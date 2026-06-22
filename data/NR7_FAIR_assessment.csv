@@ -1,0 +1,804 @@
+unique_id;party;iso3c;indicator_name;indicator_code;F1a;F1b;F2a;F2b;A1a;A1b;I1;I2;R1a;R1b;R1c;R1d;F;A;I;R
+ORT-NR7ID-AL-293449-1;Albania;ALB;1.1 Percentage of land and sea area covered by biodiversity-inclusive spatial plans;1.1;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+ORT-NR7ID-AL-293437-1;Albania;ALB;2.1 Area under restoration;2.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-AL-293440-1;Albania;ALB;5.1 Proportion of fish stocks within biologically sustainable levels;5.1;4;4;0;0;0;0;0;0;0;0;0;0;8;0;0;0
+ORT-NR7ID-AL-293424-1;Albania;ALB;9.1 Benefits from the sustainable use of wild species;9.1;4;4;0;0;0;0;0;0;0;0;0;0;8;0;0;0
+ORT-NR7ID-AL-293423-1;Albania;ALB;9.2 Percentage of the population in traditional occupations;9.2;4;4;0;0;0;0;0;0;0;0;0;0;8;0;0;0
+ORT-NR7ID-AL-293422-1;Albania;ALB;10.2 Progress towards sustainable forest management;10.2;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+ORT-NR7ID-AL-293410-1;Albania;ALB;18.1 Positive incentives in place to promote biodiversity conservation and sustainable use;18.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-AL-293409-1;Albania;ALB;18.2 Value of subsidies and other incentives harmful to biodiversity;18.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-AL-293407-1;Albania;ALB;21.1 Indicator on biodiversity information for monitoring the Kunming-Montreal Global Biodiversity Framework;21.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-AL-293405-1;Albania;ALB;22.1 Land-use change and land tenure in the traditional territories of indigenous peoples and local communities;22.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-AL-293451-1;Albania;ALB;A.1 Red List of Ecosystems;A.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-AL-293458-1;Albania;ALB;A.2 Extent of natural ecosystems;A.2;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+ORT-NR7ID-AL-293459-1;Albania;ALB;A.3 Red List Index;A.3;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-AL-293450-1;Albania;ALB;A.4 Proportion of populations within species with an effective population size greater than 500;A.4;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-AL-293457-1;Albania;ALB;B.1 Services provided by ecosystems;B.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-AL-293454-1;Albania;ALB;C.1 Monetary benefits received in accordance with applicable internationally agreed access and benefit-sharing instruments;C.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-AL-293453-1;Albania;ALB;C.2 Non-monetary benefits arising from applicable international access and benefit-sharing instruments;C.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-AL-293456-1;Albania;ALB;D.1 International public funding, including official development assistance for conservation and sustainable use of biodiversity and ecosystems;D.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-AL-293455-1;Albania;ALB;D.2 Domestic public funding on conservation and sustainable use of biodiversity and ecosystems;D.2;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+ORT-NR7ID-AL-293452-1;Albania;ALB;D.3 Private funding (domestic and international) on conservation and sustainable use of biodiversity and ecosystems;D.3;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-AM-284884-1;Armenia;ARM;1.1 Percentage of land and sea area covered by biodiversity-inclusive spatial plans;1.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;0;0;0;0;#N/A;#N/A;#N/A;0
+ORT-NR7ID-AM-284883-1;Armenia;ARM;2.1 Area under restoration;2.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;0;0;0;0;#N/A;#N/A;#N/A;0
+ORT-NR7ID-AM-284882-1;Armenia;ARM;3.1 Coverage of protected areas and other effective area-based conservation measures;3.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;0;0;0;0;#N/A;#N/A;#N/A;0
+ORT-NR7ID-AM-284889-1;Armenia;ARM;5.1 Proportion of fish stocks within biologically sustainable levels;5.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-AM-284888-1;Armenia;ARM;6.1 Rate of invasive alien species establishment;6.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-AM-284887-1;Armenia;ARM;7.1 Index of coastal eutrophication;7.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-AM-284853-1;Armenia;ARM;7.2 Pesticide environment concentration and/or aggregated total applied toxicity;7.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-AM-284881-1;Armenia;ARM;9.1 Benefits from the sustainable use of wild species;9.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-AM-284880-1;Armenia;ARM;9.2 Percentage of the population in traditional occupations;9.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-AM-284879-1;Armenia;ARM;10.1 Proportion of agricultural area under productive and sustainable agriculture;10.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-AM-284867-1;Armenia;ARM;10.2 Progress towards sustainable forest management;10.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;0;0;0;0;#N/A;#N/A;#N/A;0
+ORT-NR7ID-AM-284877-1;Armenia;ARM;12.1 Average share of the built-up area of cities that is green or blue space for public use for all;12.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-AM-284876-1;Armenia;ARM;15.1 Number of companies disclosing their biodiversity-related risks, dependencies and impacts;15.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;0;0;0;0;#N/A;#N/A;#N/A;0
+ORT-NR7ID-AM-284875-1;Armenia;ARM;18.1 Positive incentives in place to promote biodiversity conservation and sustainable use;18.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-AM-284874-1;Armenia;ARM;18.2 Value of subsidies and other incentives harmful to biodiversity;18.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-AM-284865-1;Armenia;ARM;21.1 Indicator on biodiversity information for monitoring the Kunming-Montreal Global Biodiversity Framework;21.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-AM-284878-1;Armenia;ARM;22.1 Land-use change and land tenure in the traditional territories of indigenous peoples and local communities;22.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-AM-284898-1;Armenia;ARM;NA;A.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-AM-284890-1;Armenia;ARM;A.2 Extent of natural ecosystems;A.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-AM-284897-1;Armenia;ARM;A.3 Red List Index;A.3;#N/A;#N/A;#N/A;0;50;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-AM-284895-1;Armenia;ARM;A.4 Proportion of populations within species with an effective population size greater than 500;A.4;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-AM-284891-1;Armenia;ARM;B.1 Services provided by ecosystems;B.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-AM-284886-1;Armenia;ARM;C.1 Monetary benefits received in accordance with applicable internationally agreed access and benefit-sharing instruments;C.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-AM-284885-1;Armenia;ARM;C.2 Non-monetary benefits arising from applicable international access and benefit-sharing instruments;C.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-AM-284896-1;Armenia;ARM;D.1 International public funding, including official development assistance for conservation and sustainable use of biodiversity and ecosystems;D.1;#N/A;#N/A;#N/A;0;50;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-AM-284894-1;Armenia;ARM;D.2 Domestic public funding on conservation and sustainable use of biodiversity and ecosystems;D.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;0;0;0;0;#N/A;#N/A;#N/A;0
+ORT-NR7ID-AM-284893-1;Armenia;ARM;D.3 Private funding (domestic and international) on conservation and sustainable use of biodiversity and ecosystems;D.3;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-AT-293379-1;Austria;AUT;1.1 Percentage of land and sea area covered by biodiversity-inclusive spatial plans;1.1;4;4;0;0;0;0;0;0;0;0;0;0;8;0;0;0
+ORT-NR7ID-AT-293378-1;Austria;AUT;2.1 Area under restoration;2.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-AT-293377-1;Austria;AUT;3.1 Coverage of protected areas and other effective area-based conservation measures;3.1;4;4;0;0;0;0;0;0;0;0;0;0;8;0;0;0
+ORT-NR7ID-AT-293376-1;Austria;AUT;5.1 Proportion of fish stocks within biologically sustainable levels;5.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-AT-293375-1;Austria;AUT;6.1 Rate of invasive alien species establishment;6.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-AT-293374-1;Austria;AUT;7.1 Index of coastal eutrophication;7.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-AT-293373-1;Austria;AUT;7.2 Pesticide environment concentration and/or aggregated total applied toxicity;7.2;4;4;0;0;0;0;0;0;0;0;0;0;8;0;0;0
+ORT-NR7ID-AT-293372-1;Austria;AUT;9.1 Benefits from the sustainable use of wild species;9.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-AT-293371-1;Austria;AUT;9.2 Percentage of the population in traditional occupations;9.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-AT-293370-1;Austria;AUT;10.1 Proportion of agricultural area under productive and sustainable agriculture;10.1;4;4;4;4;0;0;30;50;0;0;10;10;16;0;80;20
+ORT-NR7ID-AT-293369-1;Austria;AUT;10.2 Progress towards sustainable forest management;10.2;4;4;0;0;0;0;0;0;0;0;0;0;8;0;0;0
+ORT-NR7ID-AT-293368-1;Austria;AUT;12.1 Average share of the built-up area of cities that is green or blue space for public use for all;12.1;4;4;0;0;0;0;0;0;0;0;0;0;8;0;0;0
+ORT-NR7ID-AT-293367-1;Austria;AUT;15.1 Number of companies disclosing their biodiversity-related risks, dependencies and impacts;15.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-AT-293366-1;Austria;AUT;18.1 Positive incentives in place to promote biodiversity conservation and sustainable use;18.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-AT-293365-1;Austria;AUT;18.2 Value of subsidies and other incentives harmful to biodiversity;18.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-AT-293364-1;Austria;AUT;21.1 Indicator on biodiversity information for monitoring the Kunming-Montreal Global Biodiversity Framework;21.1;4;4;4;25;50;50;30;50;0;0;25;25;37;100;80;50
+ORT-NR7ID-AT-293363-1;Austria;AUT;22.1 Land-use change and land tenure in the traditional territories of indigenous peoples and local communities;22.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-AT-293389-1;Austria;AUT;A.1 Red List of Ecosystems;A.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-AT-293388-1;Austria;AUT;A.2 Extent of natural ecosystems;A.2;4;4;4;4;0;0;30;50;0;0;10;10;16;0;80;20
+ORT-NR7ID-AT-293387-1;Austria;AUT;A.3 Red List Index;A.3;4;4;0;4;0;0;0;0;0;0;0;0;12;0;0;0
+ORT-NR7ID-AT-293386-1;Austria;AUT;A.4 Proportion of populations within species with an effective population size greater than 500;A.4;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-AT-293385-1;Austria;AUT;B.1 Services provided by ecosystems;B.1;4;4;4;4;0;0;30;50;0;0;10;10;16;0;80;20
+ORT-NR7ID-AT-293384-1;Austria;AUT;C.1 Monetary benefits received in accordance with applicable internationally agreed access and benefit-sharing instruments;C.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-AT-293383-1;Austria;AUT;C.2 Non-monetary benefits arising from applicable international access and benefit-sharing instruments;C.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-AT-293382-1;Austria;AUT;D.1 International public funding, including official development assistance for conservation and sustainable use of biodiversity and ecosystems;D.1;4;4;4;4;0;0;30;50;0;0;10;10;16;0;80;20
+ORT-NR7ID-AT-293381-1;Austria;AUT;D.2 Domestic public funding on conservation and sustainable use of biodiversity and ecosystems;D.2;4;4;4;4;0;0;30;50;0;0;10;10;16;0;80;20
+ORT-NR7ID-AT-293380-1;Austria;AUT;D.3 Private funding (domestic and international) on conservation and sustainable use of biodiversity and ecosystems;D.3;4;4;4;4;0;0;30;50;0;0;10;10;16;0;80;20
+ORT-NR7ID-BE-290516-1;Belgium;BEL;1.1 Percentage of land and sea area covered by biodiversity-inclusive spatial plans;1.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-BE-290517-1;Belgium;BEL;2.1 Area under restoration;2.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-BE-290518-1;Belgium;BEL;3.1 Coverage of protected areas and other effective area-based conservation measures;3.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;0;0;0;0;#N/A;#N/A;#N/A;0
+ORT-NR7ID-BE-290535-1;Belgium;BEL;5.1 Proportion of fish stocks within biologically sustainable levels;5.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-BE-290539-1;Belgium;BEL;6.1 Rate of invasive alien species establishment;6.1;#N/A;#N/A;#N/A;#N/A;50;#N/A;30;50;0;25;25;25;#N/A;#N/A;80;75
+ORT-NR7ID-BE-290540-1;Belgium;BEL;7.1 Index of coastal eutrophication;7.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-BE-290534-1;Belgium;BEL;7.2 Pesticide environment concentration and/or aggregated total applied toxicity;7.2;#N/A;#N/A;#N/A;#N/A;50;0;30;30;0;0;25;10;#N/A;50;60;35
+ORT-NR7ID-BE-290519-1;Belgium;BEL;9.1 Benefits from the sustainable use of wild species;9.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;0;0;0;0;#N/A;#N/A;#N/A;0
+ORT-NR7ID-BE-290520-1;Belgium;BEL;9.2 Percentage of the population in traditional occupations;9.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-BE-290521-1;Belgium;BEL;10.1 Proportion of agricultural area under productive and sustainable agriculture;10.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-BE-290515-1;Belgium;BEL;10.2 Progress towards sustainable forest management;10.2;#N/A;#N/A;#N/A;#N/A;0;0;30;50;0;0;10;10;#N/A;0;80;20
+ORT-NR7ID-BE-290538-1;Belgium;BEL;12.1 Average share of the built-up area of cities that is green or blue space for public use for all;12.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-BE-290522-1;Belgium;BEL;15.1 Number of companies disclosing their biodiversity-related risks, dependencies and impacts;15.1;#N/A;#N/A;#N/A;#N/A;50;#N/A;30;50;0;0;25;25;#N/A;#N/A;80;50
+ORT-NR7ID-BE-290523-1;Belgium;BEL;18.1 Positive incentives in place to promote biodiversity conservation and sustainable use;18.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-BE-290524-1;Belgium;BEL;18.2 Value of subsidies and other incentives harmful to biodiversity;18.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-BE-290536-1;Belgium;BEL;21.1 Indicator on biodiversity information for monitoring the Kunming-Montreal Global Biodiversity Framework;21.1;#N/A;#N/A;#N/A;#N/A;50;#N/A;30;50;0;0;25;25;#N/A;#N/A;80;50
+ORT-NR7ID-BE-290525-1;Belgium;BEL;22.1 Land-use change and land tenure in the traditional territories of indigenous peoples and local communities;22.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-BE-290526-1;Belgium;BEL;A.1 Red List of Ecosystems;A.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-BE-290537-1;Belgium;BEL;A.2 Extent of natural ecosystems;A.2;#N/A;#N/A;#N/A;#N/A;#N/A;0;#N/A;#N/A;0;0;0;10;#N/A;#N/A;#N/A;10
+ORT-NR7ID-BE-290514-1;Belgium;BEL;A.3 Red List Index;A.3;#N/A;#N/A;#N/A;#N/A;#N/A;0;#N/A;#N/A;0;0;0;10;#N/A;#N/A;#N/A;10
+ORT-NR7ID-BE-290527-1;Belgium;BEL;A.4 Proportion of populations within species with an effective population size greater than 500;A.4;#N/A;#N/A;#N/A;#N/A;50;#N/A;30;50;0;0;25;25;#N/A;#N/A;80;50
+ORT-NR7ID-BE-290528-1;Belgium;BEL;B.1 Services provided by ecosystems;B.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-BE-290529-1;Belgium;BEL;C.1 Monetary benefits received in accordance with applicable internationally agreed access and benefit-sharing instruments;C.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-BE-290530-1;Belgium;BEL;C.2 Non-monetary benefits arising from applicable international access and benefit-sharing instruments;C.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-BE-290531-1;Belgium;BEL;D.1 International public funding, including official development assistance for conservation and sustainable use of biodiversity and ecosystems;D.1;#N/A;#N/A;#N/A;#N/A;#N/A;0;#N/A;#N/A;0;0;0;10;#N/A;#N/A;#N/A;10
+ORT-NR7ID-BE-290532-1;Belgium;BEL;D.2 Domestic public funding on conservation and sustainable use of biodiversity and ecosystems;D.2;#N/A;#N/A;#N/A;#N/A;0;#N/A;30;50;0;25;10;25;#N/A;#N/A;80;60
+ORT-NR7ID-BE-290533-1;Belgium;BEL;D.3 Private funding (domestic and international) on conservation and sustainable use of biodiversity and ecosystems;D.3;#N/A;#N/A;#N/A;#N/A;0;#N/A;30;50;0;25;10;25;#N/A;#N/A;80;60
+ORT-NR7-CY-288577-1;Cyprus;CYP;1.1 Percentage of land and sea area covered by biodiversity-inclusive spatial plans;1.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7-CY-288577-1;Cyprus;CYP;2.1 Area under restoration;2.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7-CY-288577-1;Cyprus;CYP;3.1 Coverage of protected areas and other effective area-based conservation measures;3.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7-CY-288577-1;Cyprus;CYP;5.1 Proportion of fish stocks within biologically sustainable levels;5.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7-CY-288577-1;Cyprus;CYP;6.1 Rate of invasive alien species establishment;6.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7-CY-288577-1;Cyprus;CYP;7.1 Index of coastal eutrophication;7.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7-CY-288577-1;Cyprus;CYP;7.2 Pesticide environment concentration and/or aggregated total applied toxicity;7.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7-CY-288577-1;Cyprus;CYP;9.1 Benefits from the sustainable use of wild species;9.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7-CY-288577-1;Cyprus;CYP;9.2 Percentage of the population in traditional occupations;9.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7-CY-288577-1;Cyprus;CYP;10.1 Proportion of agricultural area under productive and sustainable agriculture;10.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7-CY-288577-1;Cyprus;CYP;10.2 Progress towards sustainable forest management;10.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7-CY-288577-1;Cyprus;CYP;12.1 Average share of the built-up area of cities that is green or blue space for public use for all;12.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7-CY-288577-1;Cyprus;CYP;15.1 Number of companies disclosing their biodiversity-related risks, dependencies and impacts;15.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7-CY-288577-1;Cyprus;CYP;18.1 Positive incentives in place to promote biodiversity conservation and sustainable use;18.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7-CY-288577-1;Cyprus;CYP;18.2 Value of subsidies and other incentives harmful to biodiversity;18.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7-CY-288577-1;Cyprus;CYP;21.1 Indicator on biodiversity information for monitoring the Kunming-Montreal Global Biodiversity Framework;21.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7-CY-288577-1;Cyprus;CYP;22.1 Land-use change and land tenure in the traditional territories of indigenous peoples and local communities;22.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7-CY-288577-1;Cyprus;CYP;A.1 Red List of Ecosystems;A.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7-CY-288577-1;Cyprus;CYP;A.2 Extent of natural ecosystems;A.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7-CY-288577-1;Cyprus;CYP;A.3 Red List Index;A.3;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7-CY-288577-1;Cyprus;CYP;A.4 Proportion of populations within species with an effective population size greater than 500;A.4;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7-CY-288577-1;Cyprus;CYP;B.1 Services provided by ecosystems;B.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7-CY-288577-1;Cyprus;CYP;C.1 Monetary benefits received in accordance with applicable internationally agreed access and benefit-sharing instruments;C.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7-CY-288577-1;Cyprus;CYP;C.2 Non-monetary benefits arising from applicable international access and benefit-sharing instruments;C.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7-CY-288577-1;Cyprus;CYP;D.1 International public funding, including official development assistance for conservation and sustainable use of biodiversity and ecosystems;D.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7-CY-288577-1;Cyprus;CYP;D.2 Domestic public funding on conservation and sustainable use of biodiversity and ecosystems;D.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7-CY-288577-1;Cyprus;CYP;D.3 Private funding (domestic and international) on conservation and sustainable use of biodiversity and ecosystems;D.3;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-CZ-292561-1;Czechia;CZE;1.1 Percentage of land and sea area covered by biodiversity-inclusive spatial plans;1.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-CZ-292559-1;Czechia;CZE;2.1 Area under restoration;2.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-CZ-292560-1;Czechia;CZE;3.1 Coverage of protected areas and other effective area-based conservation measures;3.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-CZ-292555-1;Czechia;CZE;5.1 Proportion of fish stocks within biologically sustainable levels;5.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-CZ-292535-1;Czechia;CZE;6.1 Rate of invasive alien species establishment;6.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-CZ-292558-1;Czechia;CZE;7.1 Index of coastal eutrophication;7.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-CZ-292544-1;Czechia;CZE;7.2 Pesticide environment concentration and/or aggregated total applied toxicity;7.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-CZ-292554-1;Czechia;CZE;9.1 Benefits from the sustainable use of wild species;9.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-CZ-292553-1;Czechia;CZE;9.2 Percentage of the population in traditional occupations;9.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-CZ-292556-1;Czechia;CZE;10.1 Proportion of agricultural area under productive and sustainable agriculture;10.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-CZ-292557-1;Czechia;CZE;10.2 Progress towards sustainable forest management;10.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-CZ-292528-1;Czechia;CZE;12.1 Average share of the built-up area of cities that is green or blue space for public use for all;12.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-CZ-292543-1;Czechia;CZE;15.1 Number of companies disclosing their biodiversity-related risks, dependencies and impacts;15.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-CZ-292534-1;Czechia;CZE;18.1 Positive incentives in place to promote biodiversity conservation and sustainable use;18.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-CZ-292533-1;Czechia;CZE;18.2 Value of subsidies and other incentives harmful to biodiversity;18.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-CZ-292542-1;Czechia;CZE;21.1 Indicator on biodiversity information for monitoring the Kunming-Montreal Global Biodiversity Framework;21.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-CZ-292541-1;Czechia;CZE;22.1 Land-use change and land tenure in the traditional territories of indigenous peoples and local communities;22.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-CZ-292529-1;Czechia;CZE;A.1 Red List of Ecosystems;A.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-CZ-292574-1;Czechia;CZE;A.2 Extent of natural ecosystems;A.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-CZ-292562-1;Czechia;CZE;A.3 Red List Index;A.3;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-CZ-292573-1;Czechia;CZE;A.4 Proportion of populations within species with an effective population size greater than 500;A.4;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-CZ-292569-1;Czechia;CZE;B.1 Services provided by ecosystems;B.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-CZ-292572-1;Czechia;CZE;C.1 Monetary benefits received in accordance with applicable internationally agreed access and benefit-sharing instruments;C.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-CZ-292526-1;Czechia;CZE;C.2 Non-monetary benefits arising from applicable international access and benefit-sharing instruments;C.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-CZ-292565-1;Czechia;CZE;D.1 International public funding, including official development assistance for conservation and sustainable use of biodiversity and ecosystems;D.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-CZ-292564-1;Czechia;CZE;D.2 Domestic public funding on conservation and sustainable use of biodiversity and ecosystems;D.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-CZ-292563-1;Czechia;CZE;D.3 Private funding (domestic and international) on conservation and sustainable use of biodiversity and ecosystems;D.3;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-EE-293661-1;Estonia;EST;1.1 Percentage of land and sea area covered by biodiversity-inclusive spatial plans;1.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;0;0;0;0;#N/A;#N/A;#N/A;0
+ORT-NR7ID-EE-293664-1;Estonia;EST;2.1 Area under restoration;2.1;#N/A;0;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;0;0;0;0;#N/A;#N/A;#N/A;0
+ORT-NR7ID-EE-293655-1;Estonia;EST;3.1 Coverage of protected areas and other effective area-based conservation measures;3.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;0;0;0;0;#N/A;#N/A;#N/A;0
+ORT-NR7ID-EE-293651-1;Estonia;EST;5.1 Proportion of fish stocks within biologically sustainable levels;5.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-EE-293658-1;Estonia;EST;6.1 Rate of invasive alien species establishment;6.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;0;0;0;0;#N/A;#N/A;#N/A;0
+ORT-NR7ID-EE-293649-1;Estonia;EST;7.1 Index of coastal eutrophication;7.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-EE-293650-1;Estonia;EST;7.2 Pesticide environment concentration and/or aggregated total applied toxicity;7.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-EE-293648-1;Estonia;EST;9.1 Benefits from the sustainable use of wild species;9.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-EE-293673-1;Estonia;EST;9.2 Percentage of the population in traditional occupations;9.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-EE-293663-1;Estonia;EST;10.1 Proportion of agricultural area under productive and sustainable agriculture;10.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;0;0;0;0;#N/A;#N/A;#N/A;0
+ORT-NR7ID-EE-293652-1;Estonia;EST;10.2 Progress towards sustainable forest management;10.2;#N/A;#N/A;#N/A;#N/A;0;0;#N/A;#N/A;0;0;10;10;#N/A;0;#N/A;20
+ORT-NR7ID-EE-293656-1;Estonia;EST;12.1 Average share of the built-up area of cities that is green or blue space for public use for all;12.1;#N/A;#N/A;#N/A;#N/A;#N/A;30;#N/A;#N/A;0;0;10;0;#N/A;#N/A;#N/A;10
+ORT-NR7ID-EE-293647-1;Estonia;EST;15.1 Number of companies disclosing their biodiversity-related risks, dependencies and impacts;15.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-EE-293654-1;Estonia;EST;18.1 Positive incentives in place to promote biodiversity conservation and sustainable use;18.1;#N/A;#N/A;#N/A;#N/A;0;0;30;50;0;0;10;0;#N/A;0;80;10
+ORT-NR7ID-EE-293660-1;Estonia;EST;18.2 Value of subsidies and other incentives harmful to biodiversity;18.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-EE-293659-1;Estonia;EST;21.1 Indicator on biodiversity information for monitoring the Kunming-Montreal Global Biodiversity Framework;21.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;0;0;0;0;#N/A;#N/A;#N/A;0
+ORT-NR7ID-EE-293672-1;Estonia;EST;22.1 Land-use change and land tenure in the traditional territories of indigenous peoples and local communities;22.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-EE-293669-1;Estonia;EST;A.1 Red List of Ecosystems;A.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-EE-293653-1;Estonia;EST;A.2 Extent of natural ecosystems;A.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;0;0;0;0;#N/A;#N/A;#N/A;0
+ORT-NR7ID-EE-293662-1;Estonia;EST;A.3 Red List Index;A.3;#N/A;#N/A;#N/A;#N/A;0;0;30;#N/A;0;0;10;10;#N/A;0;#N/A;20
+ORT-NR7ID-EE-293665-1;Estonia;EST;A.4 Proportion of populations within species with an effective population size greater than 500;A.4;#N/A;#N/A;#N/A;#N/A;50;#N/A;30;50;0;0;25;25;#N/A;#N/A;80;50
+ORT-NR7ID-EE-293657-1;Estonia;EST;B.1 Services provided by ecosystems;B.1;#N/A;#N/A;#N/A;#N/A;0;0;30;#N/A;0;0;0;0;#N/A;0;#N/A;0
+ORT-NR7ID-EE-293671-1;Estonia;EST;C.1 Monetary benefits received in accordance with applicable internationally agreed access and benefit-sharing instruments;C.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-EE-293670-1;Estonia;EST;C.2 Non-monetary benefits arising from applicable international access and benefit-sharing instruments;C.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-EE-293668-1;Estonia;EST;D.1 International public funding, including official development assistance for conservation and sustainable use of biodiversity and ecosystems;D.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-EE-293667-1;Estonia;EST;D.2 Domestic public funding on conservation and sustainable use of biodiversity and ecosystems;D.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-EE-293666-1;Estonia;EST;D.3 Private funding (domestic and international) on conservation and sustainable use of biodiversity and ecosystems;D.3;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-EU-282934-1;European Union;EUU;1.1 Percentage of land and sea area covered by biodiversity-inclusive spatial plans;1.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-EU-282933-1;European Union;EUU;2.1 Area under restoration;2.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-EU-282932-1;European Union;EUU;3.1 Coverage of protected areas and other effective area-based conservation measures;3.1;#N/A;#N/A;#N/A;#N/A;50;#N/A;30;50;0;25;0;0;#N/A;#N/A;80;25
+ORT-NR7ID-EU-282931-1;European Union;EUU;5.1 Proportion of fish stocks within biologically sustainable levels;5.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-EU-282930-1;European Union;EUU;6.1 Rate of invasive alien species establishment;6.1;#N/A;#N/A;#N/A;#N/A;#N/A;0;#N/A;#N/A;0;0;0;0;#N/A;#N/A;#N/A;0
+ORT-NR7ID-EU-282828-1;European Union;EUU;7.1 Index of coastal eutrophication;7.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-EU-282929-1;European Union;EUU;7.2 Pesticide environment concentration and/or aggregated total applied toxicity;7.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-EU-282928-1;European Union;EUU;9.1 Benefits from the sustainable use of wild species;9.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-EU-282927-1;European Union;EUU;9.2 Percentage of the population in traditional occupations;9.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-EU-282926-1;European Union;EUU;10.1 Proportion of agricultural area under productive and sustainable agriculture;10.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-EU-282829-1;European Union;EUU;10.2 Progress towards sustainable forest management;10.2;#N/A;#N/A;#N/A;0;50;#N/A;30;50;0;25;25;0;#N/A;#N/A;80;50
+ORT-NR7ID-EU-282925-1;European Union;EUU;12.1 Average share of the built-up area of cities that is green or blue space for public use for all;12.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-EU-282924-1;European Union;EUU;15.1 Number of companies disclosing their biodiversity-related risks, dependencies and impacts;15.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-EU-282923-1;European Union;EUU;18.1 Positive incentives in place to promote biodiversity conservation and sustainable use;18.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-EU-282922-1;European Union;EUU;18.2 Value of subsidies and other incentives harmful to biodiversity;18.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;0;0;0;0;#N/A;#N/A;#N/A;0
+ORT-NR7ID-EU-282819-1;European Union;EUU;21.1 Indicator on biodiversity information for monitoring the Kunming-Montreal Global Biodiversity Framework;21.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-EU-282921-1;European Union;EUU;22.1 Land-use change and land tenure in the traditional territories of indigenous peoples and local communities;22.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-EU-282943-1;European Union;EUU;A.1 Red List of Ecosystems;A.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-EU-282920-1;European Union;EUU;A.2 Extent of natural ecosystems;A.2;#N/A;#N/A;#N/A;#N/A;#N/A;0;#N/A;#N/A;0;25;0;0;#N/A;#N/A;#N/A;25
+ORT-NR7ID-EU-282942-1;European Union;EUU;A.3 Red List Index;A.3;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-EU-282941-1;European Union;EUU;A.4 Proportion of populations within species with an effective population size greater than 500;A.4;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-EU-282940-1;European Union;EUU;B.1 Services provided by ecosystems;B.1;#N/A;#N/A;#N/A;#N/A;50;#N/A;30;50;0;25;0;0;#N/A;#N/A;80;25
+ORT-NR7ID-EU-282954-1;European Union;EUU;C.1 Monetary benefits received in accordance with applicable internationally agreed access and benefit-sharing instruments;C.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-EU-282938-1;European Union;EUU;C.2 Non-monetary benefits arising from applicable international access and benefit-sharing instruments;C.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-EU-282937-1;European Union;EUU;D.1 International public funding, including official development assistance for conservation and sustainable use of biodiversity and ecosystems;D.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;0;0;0;0;#N/A;#N/A;#N/A;0
+ORT-NR7ID-EU-282936-1;European Union;EUU;D.2 Domestic public funding on conservation and sustainable use of biodiversity and ecosystems;D.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;0;0;0;0;#N/A;#N/A;#N/A;0
+ORT-NR7ID-EU-282935-1;European Union;EUU;D.3 Private funding (domestic and international) on conservation and sustainable use of biodiversity and ecosystems;D.3;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-FI-283853-1;Finland;FIN;1.1 Percentage of land and sea area covered by biodiversity-inclusive spatial plans;1.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-FI-283839-1;Finland;FIN;2.1 Area under restoration;2.1;10;10;0;0;0;0;30;10;0;0;0;0;20;0;40;0
+ORT-NR7ID-FI-283835-1;Finland;FIN;3.1 Coverage of protected areas and other effective area-based conservation measures;3.1;0;4;0;4;0;0;0;0;0;0;0;10;8;0;0;10
+ORT-NR7ID-FI-283858-1;Finland;FIN;5.1 Proportion of fish stocks within biologically sustainable levels;5.1;4;4;4;4;0;0;30;50;0;0;10;10;16;0;80;20
+ORT-NR7ID-FI-283855-1;Finland;FIN;6.1 Rate of invasive alien species establishment;6.1;4;4;4;4;0;0;30;50;0;0;10;10;16;0;80;20
+ORT-NR7ID-FI-283834-1;Finland;FIN;7.1 Index of coastal eutrophication;7.1;4;4;4;4;0;0;30;50;0;0;10;10;16;0;80;20
+ORT-NR7ID-FI-283854-1;Finland;FIN;7.2 Pesticide environment concentration and/or aggregated total applied toxicity;7.2;20;4;25;4;50;0;30;50;0;0;25;10;53;50;80;35
+ORT-NR7ID-FI-283832-1;Finland;FIN;9.1 Benefits from the sustainable use of wild species;9.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-FI-283840-1;Finland;FIN;9.2 Percentage of the population in traditional occupations;9.2;4;4;25;25;50;0;30;50;0;0;25;10;58;50;80;35
+ORT-NR7ID-FI-283850-1;Finland;FIN;10.1 Proportion of agricultural area under productive and sustainable agriculture;10.1;20;10;25;0;50;0;30;50;0;0;25;0;55;50;80;25
+ORT-NR7ID-FI-283847-1;Finland;FIN;10.2 Progress towards sustainable forest management;10.2;20;20;25;25;50;50;30;50;0;0;25;25;90;100;80;50
+ORT-NR7ID-FI-283842-2;Finland;FIN;12.1 Average share of the built-up area of cities that is green or blue space for public use for all;12.1;4;4;4;4;0;0;30;50;0;0;10;10;16;0;80;20
+ORT-NR7ID-FI-283857-1;Finland;FIN;15.1 Number of companies disclosing their biodiversity-related risks, dependencies and impacts;15.1;4;4;4;4;0;0;30;50;0;0;10;10;16;0;80;20
+ORT-NR7ID-FI-283846-1;Finland;FIN;18.1 Positive incentives in place to promote biodiversity conservation and sustainable use;18.1;0;4;0;4;0;0;0;50;0;0;0;10;8;0;50;10
+ORT-NR7ID-FI-283843-1;Finland;FIN;18.2 Value of subsidies and other incentives harmful to biodiversity;18.2;10;4;25;4;50;0;30;50;0;0;10;0;43;50;80;10
+ORT-NR7ID-FI-283833-1;Finland;FIN;21.1 Indicator on biodiversity information for monitoring the Kunming-Montreal Global Biodiversity Framework;21.1;4;20;25;25;50;50;30;50;0;0;25;25;74;100;80;50
+ORT-NR7ID-FI-283852-1;Finland;FIN;22.1 Land-use change and land tenure in the traditional territories of indigenous peoples and local communities;22.1;4;4;4;4;0;0;30;50;0;0;10;10;16;0;80;20
+ORT-NR7ID-FI-283838-1;Finland;FIN;A.1 Red List of Ecosystems;A.1;20;20;25;25;50;0;30;50;0;0;25;0;90;50;80;25
+ORT-NR7ID-FI-283848-1;Finland;FIN;A.2 Extent of natural ecosystems;A.2;4;4;4;4;0;0;30;50;0;0;10;10;16;0;80;20
+ORT-NR7ID-FI-283837-1;Finland;FIN;A.3 Red List Index;A.3;20;20;25;25;0;0;30;50;0;0;0;0;90;0;80;0
+ORT-NR7ID-FI-283836-1;Finland;FIN;A.4 Proportion of populations within species with an effective population size greater than 500;A.4;4;4;4;4;0;0;30;50;0;0;10;10;16;0;80;20
+ORT-NR7ID-FI-283856-1;Finland;FIN;B.1 Services provided by ecosystems;B.1;20;20;4;4;0;0;30;50;0;0;10;0;48;0;80;10
+ORT-NR7ID-FI-283831-1;Finland;FIN;C.1 Monetary benefits received in accordance with applicable internationally agreed access and benefit-sharing instruments;C.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-FI-283844-1;Finland;FIN;C.2 Non-monetary benefits arising from applicable international access and benefit-sharing instruments;C.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-FI-283849-1;Finland;FIN;D.1 International public funding, including official development assistance for conservation and sustainable use of biodiversity and ecosystems;D.1;4;4;4;4;0;0;30;50;0;0;10;10;16;0;80;20
+ORT-NR7ID-FI-283845-1;Finland;FIN;D.2 Domestic public funding on conservation and sustainable use of biodiversity and ecosystems;D.2;4;4;4;4;0;0;30;50;0;0;10;10;16;0;80;20
+ORT-NR7ID-FI-283841-1;Finland;FIN;D.3 Private funding (domestic and international) on conservation and sustainable use of biodiversity and ecosystems;D.3;4;4;4;4;0;0;30;50;0;0;10;10;16;0;80;20
+ORT-NR7ID-FR-287983-1;France;FRA;1.1 Percentage of land and sea area covered by biodiversity-inclusive spatial plans;1.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-FR-287966-1;France;FRA;2.1 Area under restoration;2.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-FR-287965-1;France;FRA;3.1 Coverage of protected areas and other effective area-based conservation measures;3.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-FR-287964-1;France;FRA;5.1 Proportion of fish stocks within biologically sustainable levels;5.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-FR-287963-1;France;FRA;6.1 Rate of invasive alien species establishment;6.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-FR-287982-1;France;FRA;7.1 Index of coastal eutrophication;7.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-FR-287962-1;France;FRA;7.2 Pesticide environment concentration and/or aggregated total applied toxicity;7.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-FR-287981-1;France;FRA;9.1 Benefits from the sustainable use of wild species;9.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-FR-287980-1;France;FRA;9.2 Percentage of the population in traditional occupations;9.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-FR-287977-1;France;FRA;10.1 Proportion of agricultural area under productive and sustainable agriculture;10.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-FR-287961-1;France;FRA;10.2 Progress towards sustainable forest management;10.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-FR-287960-1;France;FRA;12.1 Average share of the built-up area of cities that is green or blue space for public use for all;12.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-FR-287959-1;France;FRA;15.1 Number of companies disclosing their biodiversity-related risks, dependencies and impacts;15.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-FR-287958-1;France;FRA;18.1 Positive incentives in place to promote biodiversity conservation and sustainable use;18.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-FR-287957-1;France;FRA;18.2 Value of subsidies and other incentives harmful to biodiversity;18.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-FR-287955-1;France;FRA;21.1 Indicator on biodiversity information for monitoring the Kunming-Montreal Global Biodiversity Framework;21.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-FR-287956-1;France;FRA;22.1 Land-use change and land tenure in the traditional territories of indigenous peoples and local communities;22.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-FR-287974-1;France;FRA;A.1 Red List of Ecosystems;A.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-FR-287973-1;France;FRA;A.2 Extent of natural ecosystems;A.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-FR-287972-1;France;FRA;A.3 Red List Index;A.3;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-FR-287971-1;France;FRA;A.4 Proportion of populations within species with an effective population size greater than 500;A.4;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-FR-287970-1;France;FRA;B.1 Services provided by ecosystems;B.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-FR-287984-1;France;FRA;C.1 Monetary benefits received in accordance with applicable internationally agreed access and benefit-sharing instruments;C.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-FR-287969-1;France;FRA;C.2 Non-monetary benefits arising from applicable international access and benefit-sharing instruments;C.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-FR-287968-1;France;FRA;D.1 International public funding, including official development assistance for conservation and sustainable use of biodiversity and ecosystems;D.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-FR-287967-1;France;FRA;D.2 Domestic public funding on conservation and sustainable use of biodiversity and ecosystems;D.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-FR-287985-1;France;FRA;D.3 Private funding (domestic and international) on conservation and sustainable use of biodiversity and ecosystems;D.3;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-DE-286716-1;Germany;DEU;1.1 Percentage of land and sea area covered by biodiversity-inclusive spatial plans;1.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-DE-286700-1;Germany;DEU;2.1 Area under restoration;2.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-DE-286693-1;Germany;DEU;3.1 Coverage of protected areas and other effective area-based conservation measures;3.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-DE-286714-1;Germany;DEU;5.1 Proportion of fish stocks within biologically sustainable levels;5.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-DE-286711-1;Germany;DEU;6.1 Rate of invasive alien species establishment;6.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-DE-286694-1;Germany;DEU;7.1 Index of coastal eutrophication;7.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-DE-286695-1;Germany;DEU;7.2 Pesticide environment concentration and/or aggregated total applied toxicity;7.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-DE-286708-1;Germany;DEU;9.1 Benefits from the sustainable use of wild species;9.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-DE-286692-1;Germany;DEU;9.2 Percentage of the population in traditional occupations;9.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-DE-286707-1;Germany;DEU;10.1 Proportion of agricultural area under productive and sustainable agriculture;10.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-DE-286696-1;Germany;DEU;10.2 Progress towards sustainable forest management;10.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-DE-286715-1;Germany;DEU;12.1 Average share of the built-up area of cities that is green or blue space for public use for all;12.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-DE-286706-1;Germany;DEU;15.1 Number of companies disclosing their biodiversity-related risks, dependencies and impacts;15.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-DE-286705-1;Germany;DEU;18.1 Positive incentives in place to promote biodiversity conservation and sustainable use;18.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-DE-286704-1;Germany;DEU;18.2 Value of subsidies and other incentives harmful to biodiversity;18.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-DE-286703-1;Germany;DEU;21.1 Indicator on biodiversity information for monitoring the Kunming-Montreal Global Biodiversity Framework;21.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-DE-286701-1;Germany;DEU;22.1 Land-use change and land tenure in the traditional territories of indigenous peoples and local communities;22.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-DE-286699-1;Germany;DEU;A.1 Red List of Ecosystems;A.1;#N/A;#N/A;#N/A;0;0;0;30;50;0;0;10;0;#N/A;0;80;10
+ORT-NR7ID-DE-286697-1;Germany;DEU;A.2 Extent of natural ecosystems;A.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-DE-286712-1;Germany;DEU;A.3 Red List Index;A.3;#N/A;#N/A;#N/A;0;50;#N/A;30;50;0;0;10;0;#N/A;#N/A;80;10
+ORT-NR7ID-DE-286713-1;Germany;DEU;A.4 Proportion of populations within species with an effective population size greater than 500;A.4;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-DE-286702-1;Germany;DEU;B.1 Services provided by ecosystems;B.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-DE-286717-1;Germany;DEU;C.1 Monetary benefits received in accordance with applicable internationally agreed access and benefit-sharing instruments;C.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-DE-286718-1;Germany;DEU;C.2 Non-monetary benefits arising from applicable international access and benefit-sharing instruments;C.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-DE-286698-1;Germany;DEU;D.1 International public funding, including official development assistance for conservation and sustainable use of biodiversity and ecosystems;D.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-DE-286710-1;Germany;DEU;D.2 Domestic public funding on conservation and sustainable use of biodiversity and ecosystems;D.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-DE-286709-1;Germany;DEU;D.3 Private funding (domestic and international) on conservation and sustainable use of biodiversity and ecosystems;D.3;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-GR-288922-1;Greece;GRC;1.1 Percentage of land and sea area covered by biodiversity-inclusive spatial plans;1.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-GR-288930-1;Greece;GRC;2.1 Area under restoration;2.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-GR-288932-1;Greece;GRC;3.1 Coverage of protected areas and other effective area-based conservation measures;3.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-GR-288931-1;Greece;GRC;5.1 Proportion of fish stocks within biologically sustainable levels;5.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-GR-288921-1;Greece;GRC;6.1 Rate of invasive alien species establishment;6.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-GR-288920-1;Greece;GRC;7.1 Index of coastal eutrophication;7.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-GR-288919-1;Greece;GRC;7.2 Pesticide environment concentration and/or aggregated total applied toxicity;7.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-GR-288918-1;Greece;GRC;9.1 Benefits from the sustainable use of wild species;9.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-GR-288917-1;Greece;GRC;9.2 Percentage of the population in traditional occupations;9.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-GR-288916-1;Greece;GRC;10.1 Proportion of agricultural area under productive and sustainable agriculture;10.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-GR-288915-1;Greece;GRC;10.2 Progress towards sustainable forest management;10.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-GR-288914-1;Greece;GRC;12.1 Average share of the built-up area of cities that is green or blue space for public use for all;12.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-GR-288913-1;Greece;GRC;15.1 Number of companies disclosing their biodiversity-related risks, dependencies and impacts;15.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-GR-288912-1;Greece;GRC;18.1 Positive incentives in place to promote biodiversity conservation and sustainable use;18.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-GR-288911-1;Greece;GRC;18.2 Value of subsidies and other incentives harmful to biodiversity;18.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-GR-288910-1;Greece;GRC;21.1 Indicator on biodiversity information for monitoring the Kunming-Montreal Global Biodiversity Framework;21.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-GR-288927-1;Greece;GRC;22.1 Land-use change and land tenure in the traditional territories of indigenous peoples and local communities;22.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-GR-288933-1;Greece;GRC;A.1 Red List of Ecosystems;A.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-GR-288923-1;Greece;GRC;A.2 Extent of natural ecosystems;A.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-GR-288936-1;Greece;GRC;A.3 Red List Index;A.3;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-GR-288926-1;Greece;GRC;A.4 Proportion of populations within species with an effective population size greater than 500;A.4;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-GR-288934-1;Greece;GRC;B.1 Services provided by ecosystems;B.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-GR-288929-1;Greece;GRC;C.1 Monetary benefits received in accordance with applicable internationally agreed access and benefit-sharing instruments;C.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-GR-288928-1;Greece;GRC;C.2 Non-monetary benefits arising from applicable international access and benefit-sharing instruments;C.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-GR-288935-1;Greece;GRC;D.1 International public funding, including official development assistance for conservation and sustainable use of biodiversity and ecosystems;D.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-GR-288925-1;Greece;GRC;D.2 Domestic public funding on conservation and sustainable use of biodiversity and ecosystems;D.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-GR-288924-1;Greece;GRC;D.3 Private funding (domestic and international) on conservation and sustainable use of biodiversity and ecosystems;D.3;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-HU-285392-1;Hungary;HUN;1.1 Percentage of land and sea area covered by biodiversity-inclusive spatial plans;1.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-HU-285970-1;Hungary;HUN;2.1 Area under restoration;2.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;0;0;0;0;#N/A;#N/A;#N/A;0
+ORT-NR7ID-HU-285968-1;Hungary;HUN;3.1 Coverage of protected areas and other effective area-based conservation measures;3.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;0;0;0;0;#N/A;#N/A;#N/A;0
+ORT-NR7ID-HU-285959-1;Hungary;HUN;5.1 Proportion of fish stocks within biologically sustainable levels;5.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-HU-285807-1;Hungary;HUN;6.1 Rate of invasive alien species establishment;6.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-HU-285962-1;Hungary;HUN;7.1 Index of coastal eutrophication;7.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-HU-285965-1;Hungary;HUN;7.2 Pesticide environment concentration and/or aggregated total applied toxicity;7.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-HU-285955-1;Hungary;HUN;9.1 Benefits from the sustainable use of wild species;9.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-HU-285912-1;Hungary;HUN;9.2 Percentage of the population in traditional occupations;9.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-HU-285946-1;Hungary;HUN;10.1 Proportion of agricultural area under productive and sustainable agriculture;10.1;#N/A;#N/A;#N/A;0;0;#N/A;30;50;0;0;0;10;#N/A;#N/A;80;10
+ORT-NR7ID-HU-285910-1;Hungary;HUN;10.2 Progress towards sustainable forest management;10.2;#N/A;#N/A;#N/A;#N/A;0;0;30;50;0;0;0;10;#N/A;0;80;10
+ORT-NR7ID-HU-285906-1;Hungary;HUN;12.1 Average share of the built-up area of cities that is green or blue space for public use for all;12.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-HU-285905-1;Hungary;HUN;15.1 Number of companies disclosing their biodiversity-related risks, dependencies and impacts;15.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-HU-285812-1;Hungary;HUN;18.1 Positive incentives in place to promote biodiversity conservation and sustainable use;18.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-HU-285816-1;Hungary;HUN;18.2 Value of subsidies and other incentives harmful to biodiversity;18.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-HU-285840-1;Hungary;HUN;21.1 Indicator on biodiversity information for monitoring the Kunming-Montreal Global Biodiversity Framework;21.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-HU-285890-1;Hungary;HUN;22.1 Land-use change and land tenure in the traditional territories of indigenous peoples and local communities;22.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-HU-285851-1;Hungary;HUN;A.1 Red List of Ecosystems;A.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-HU-285901-1;Hungary;HUN;A.2 Extent of natural ecosystems;A.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-HU-285769-1;Hungary;HUN;A.3 Red List Index;A.3;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-HU-285953-1;Hungary;HUN;A.4 Proportion of populations within species with an effective population size greater than 500;A.4;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-HU-285897-1;Hungary;HUN;B.1 Services provided by ecosystems;B.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-HU-285951-1;Hungary;HUN;C.1 Monetary benefits received in accordance with applicable internationally agreed access and benefit-sharing instruments;C.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-HU-285772-1;Hungary;HUN;C.2 Non-monetary benefits arising from applicable international access and benefit-sharing instruments;C.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-HU-285779-1;Hungary;HUN;D.1 International public funding, including official development assistance for conservation and sustainable use of biodiversity and ecosystems;D.1;#N/A;#N/A;#N/A;#N/A;50;#N/A;30;50;0;0;0;0;#N/A;#N/A;80;0
+ORT-NR7ID-HU-285402-1;Hungary;HUN;D.2 Domestic public funding on conservation and sustainable use of biodiversity and ecosystems;D.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;0;0;0;0;#N/A;#N/A;#N/A;0
+ORT-NR7ID-HU-285949-1;Hungary;HUN;D.3 Private funding (domestic and international) on conservation and sustainable use of biodiversity and ecosystems;D.3;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-IS-289254-1;Iceland;ISL;1.1 Percentage of land and sea area covered by biodiversity-inclusive spatial plans;1.1;0;4;0;4;0;0;0;0;0;0;0;10;8;0;0;10
+ORT-NR7ID-IS-289253-1;Iceland;ISL;2.1 Area under restoration;2.1;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+ORT-NR7ID-IS-289252-1;Iceland;ISL;3.1 Coverage of protected areas and other effective area-based conservation measures;3.1;0;4;0;4;0;0;0;0;0;0;0;0;8;0;0;0
+ORT-NR7ID-IS-289251-1;Iceland;ISL;5.1 Proportion of fish stocks within biologically sustainable levels;5.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-IS-289250-1;Iceland;ISL;6.1 Rate of invasive alien species establishment;6.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-IS-289249-1;Iceland;ISL;7.1 Index of coastal eutrophication;7.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-IS-289248-1;Iceland;ISL;7.2 Pesticide environment concentration and/or aggregated total applied toxicity;7.2;10;20;4;25;50;50;30;50;0;0;10;25;59;100;80;35
+ORT-NR7ID-IS-289247-1;Iceland;ISL;9.1 Benefits from the sustainable use of wild species;9.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-IS-289246-1;Iceland;ISL;9.2 Percentage of the population in traditional occupations;9.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-IS-289245-1;Iceland;ISL;10.1 Proportion of agricultural area under productive and sustainable agriculture;10.1;0;4;0;4;0;0;0;0;0;0;0;0;8;0;0;0
+ORT-NR7ID-IS-289244-1;Iceland;ISL;10.2 Progress towards sustainable forest management;10.2;10;20;25;25;50;50;30;50;0;0;25;25;80;100;80;50
+ORT-NR7ID-IS-289238-1;Iceland;ISL;12.1 Average share of the built-up area of cities that is green or blue space for public use for all;12.1;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+ORT-NR7ID-IS-289243-1;Iceland;ISL;15.1 Number of companies disclosing their biodiversity-related risks, dependencies and impacts;15.1;0;4;0;4;0;0;0;0;0;0;0;10;8;0;0;10
+ORT-NR7ID-IS-289242-1;Iceland;ISL;18.1 Positive incentives in place to promote biodiversity conservation and sustainable use;18.1;0;4;0;4;0;0;0;0;0;0;0;10;8;0;0;10
+ORT-NR7ID-IS-289241-1;Iceland;ISL;18.2 Value of subsidies and other incentives harmful to biodiversity;18.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-IS-289240-1;Iceland;ISL;21.1 Indicator on biodiversity information for monitoring the Kunming-Montreal Global Biodiversity Framework;21.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-IS-289239-1;Iceland;ISL;22.1 Land-use change and land tenure in the traditional territories of indigenous peoples and local communities;22.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-IS-289264-1;Iceland;ISL;A.1 Red List of Ecosystems;A.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-IS-289263-1;Iceland;ISL;A.2 Extent of natural ecosystems;A.2;4;4;4;4;0;0;0;0;0;0;0;10;16;0;0;10
+ORT-NR7ID-IS-289262-1;Iceland;ISL;A.3 Red List Index;A.3;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-IS-289261-1;Iceland;ISL;A.4 Proportion of populations within species with an effective population size greater than 500;A.4;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-IS-289260-1;Iceland;ISL;B.1 Services provided by ecosystems;B.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-IS-289259-1;Iceland;ISL;C.1 Monetary benefits received in accordance with applicable internationally agreed access and benefit-sharing instruments;C.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-IS-289258-1;Iceland;ISL;C.2 Non-monetary benefits arising from applicable international access and benefit-sharing instruments;C.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-IS-289257-1;Iceland;ISL;D.1 International public funding, including official development assistance for conservation and sustainable use of biodiversity and ecosystems;D.1;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+ORT-NR7ID-IS-289256-1;Iceland;ISL;D.2 Domestic public funding on conservation and sustainable use of biodiversity and ecosystems;D.2;4;20;0;4;0;50;0;0;0;0;0;10;28;50;0;10
+ORT-NR7ID-IS-289255-1;Iceland;ISL;D.3 Private funding (domestic and international) on conservation and sustainable use of biodiversity and ecosystems;D.3;4;20;0;4;0;50;0;0;0;0;0;10;28;50;0;10
+ORT-NR7ID-IE-286071-1;Ireland;IRL;1.1 Percentage of land and sea area covered by biodiversity-inclusive spatial plans;1.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-IE-286068-1;Ireland;IRL;2.1 Area under restoration;2.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-IE-285979-1;Ireland;IRL;3.1 Coverage of protected areas and other effective area-based conservation measures;3.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;0;0;0;0;#N/A;#N/A;#N/A;0
+ORT-NR7ID-IE-285966-1;Ireland;IRL;5.1 Proportion of fish stocks within biologically sustainable levels;5.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;0;0;0;0;#N/A;#N/A;#N/A;0
+ORT-NR7ID-IE-286064-1;Ireland;IRL;6.1 Rate of invasive alien species establishment;6.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-IE-285956-1;Ireland;IRL;7.1 Index of coastal eutrophication;7.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-IE-286062-1;Ireland;IRL;7.2 Pesticide environment concentration and/or aggregated total applied toxicity;7.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-IE-286054-1;Ireland;IRL;NA;9.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-IE-285969-1;Ireland;IRL;9.2 Percentage of the population in traditional occupations;9.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-IE-285961-1;Ireland;IRL;10.1 Proportion of agricultural area under productive and sustainable agriculture;10.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-IE-285975-1;Ireland;IRL;10.2 Progress towards sustainable forest management;10.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;0;0;0;0;#N/A;#N/A;#N/A;0
+ORT-NR7ID-IE-285977-1;Ireland;IRL;12.1 Average share of the built-up area of cities that is green or blue space for public use for all;12.1;#N/A;#N/A;#N/A;#N/A;50;#N/A;30;50;0;0;0;0;#N/A;#N/A;80;0
+ORT-NR7ID-IE-286060-1;Ireland;IRL;15.1 Number of companies disclosing their biodiversity-related risks, dependencies and impacts;15.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-IE-285963-1;Ireland;IRL;18.1 Positive incentives in place to promote biodiversity conservation and sustainable use;18.1;#N/A;#N/A;0;#N/A;#N/A;#N/A;#N/A;#N/A;0;0;0;0;#N/A;#N/A;#N/A;0
+ORT-NR7ID-IE-286058-1;Ireland;IRL;18.2 Value of subsidies and other incentives harmful to biodiversity;18.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-IE-285957-1;Ireland;IRL;21.1 Indicator on biodiversity information for monitoring the Kunming-Montreal Global Biodiversity Framework;21.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-IE-286056-1;Ireland;IRL;22.1 Land-use change and land tenure in the traditional territories of indigenous peoples and local communities;22.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-IE-286083-1;Ireland;IRL;NA;A.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-IE-285984-1;Ireland;IRL;A.2 Extent of natural ecosystems;A.2;#N/A;#N/A;0;0;50;0;30;50;0;0;0;0;#N/A;50;80;0
+ORT-NR7ID-IE-286075-1;Ireland;IRL;A.3 Red List Index;A.3;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-IE-286081-1;Ireland;IRL;A.4 Proportion of populations within species with an effective population size greater than 500;A.4;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-IE-286074-1;Ireland;IRL;B.1 Services provided by ecosystems;B.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-IE-286079-1;Ireland;IRL;C.1 Monetary benefits received in accordance with applicable internationally agreed access and benefit-sharing instruments;C.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-IE-286078-1;Ireland;IRL;C.2 Non-monetary benefits arising from applicable international access and benefit-sharing instruments;C.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-IE-286066-1;Ireland;IRL;D.1 International public funding, including official development assistance for conservation and sustainable use of biodiversity and ecosystems;D.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;0;0;0;0;#N/A;#N/A;#N/A;0
+ORT-NR7ID-IE-285982-1;Ireland;IRL;D.2 Domestic public funding on conservation and sustainable use of biodiversity and ecosystems;D.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;0;0;0;0;#N/A;#N/A;#N/A;0
+ORT-NR7ID-IE-286072-1;Ireland;IRL;D.3 Private funding (domestic and international) on conservation and sustainable use of biodiversity and ecosystems;D.3;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-IL-287851-1;Israel;ISR;1.1 Percentage of land and sea area covered by biodiversity-inclusive spatial plans;1.1;#N/A;#N/A;#N/A;#N/A;#N/A;0;#N/A;#N/A;0;0;0;0;#N/A;#N/A;#N/A;0
+ORT-NR7ID-IL-287850-1;Israel;ISR;2.1 Area under restoration;2.1;#N/A;#N/A;#N/A;#N/A;#N/A;0;#N/A;#N/A;0;0;0;0;#N/A;#N/A;#N/A;0
+ORT-NR7ID-IL-287855-1;Israel;ISR;3.1 Coverage of protected areas and other effective area-based conservation measures;3.1;#N/A;#N/A;#N/A;#N/A;#N/A;0;#N/A;#N/A;0;0;0;0;#N/A;#N/A;#N/A;0
+ORT-NR7ID-IL-287862-1;Israel;ISR;5.1 Proportion of fish stocks within biologically sustainable levels;5.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-IL-287852-1;Israel;ISR;6.1 Rate of invasive alien species establishment;6.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-IL-287857-1;Israel;ISR;7.1 Index of coastal eutrophication;7.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-IL-287853-1;Israel;ISR;7.2 Pesticide environment concentration and/or aggregated total applied toxicity;7.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;0;0;0;25;#N/A;#N/A;#N/A;25
+ORT-NR7ID-IL-287854-1;Israel;ISR;9.1 Benefits from the sustainable use of wild species;9.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-IL-287865-1;Israel;ISR;9.2 Percentage of the population in traditional occupations;9.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-IL-287871-1;Israel;ISR;10.1 Proportion of agricultural area under productive and sustainable agriculture;10.1;#N/A;#N/A;#N/A;#N/A;#N/A;0;#N/A;#N/A;0;0;0;0;#N/A;#N/A;#N/A;0
+ORT-NR7ID-IL-287863-1;Israel;ISR;10.2 Progress towards sustainable forest management;10.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;0;0;0;25;#N/A;#N/A;#N/A;25
+ORT-NR7ID-IL-287866-1;Israel;ISR;12.1 Average share of the built-up area of cities that is green or blue space for public use for all;12.1;#N/A;#N/A;#N/A;#N/A;#N/A;0;#N/A;#N/A;0;0;0;0;#N/A;#N/A;#N/A;0
+ORT-NR7ID-IL-287870-1;Israel;ISR;15.1 Number of companies disclosing their biodiversity-related risks, dependencies and impacts;15.1;#N/A;#N/A;#N/A;#N/A;#N/A;0;#N/A;#N/A;0;0;0;0;#N/A;#N/A;#N/A;0
+ORT-NR7ID-IL-287867-1;Israel;ISR;18.1 Positive incentives in place to promote biodiversity conservation and sustainable use;18.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;0;0;0;0;#N/A;#N/A;#N/A;0
+ORT-NR7ID-IL-287860-1;Israel;ISR;18.2 Value of subsidies and other incentives harmful to biodiversity;18.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-IL-287846-1;Israel;ISR;21.1 Indicator on biodiversity information for monitoring the Kunming-Montreal Global Biodiversity Framework;21.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-IL-287864-1;Israel;ISR;22.1 Land-use change and land tenure in the traditional territories of indigenous peoples and local communities;22.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-IL-287858-1;Israel;ISR;A.1 Red List of Ecosystems;A.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-IL-287849-1;Israel;ISR;A.2 Extent of natural ecosystems;A.2;#N/A;#N/A;#N/A;#N/A;#N/A;0;#N/A;#N/A;0;0;0;0;#N/A;#N/A;#N/A;0
+ORT-NR7ID-IL-287848-1;Israel;ISR;A.3 Red List Index;A.3;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-IL-287869-1;Israel;ISR;A.4 Proportion of populations within species with an effective population size greater than 500;A.4;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-IL-287856-1;Israel;ISR;B.1 Services provided by ecosystems;B.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-IL-287868-1;Israel;ISR;C.1 Monetary benefits received in accordance with applicable internationally agreed access and benefit-sharing instruments;C.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-IL-287845-1;Israel;ISR;C.2 Non-monetary benefits arising from applicable international access and benefit-sharing instruments;C.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-IL-287859-1;Israel;ISR;NA;D.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-IL-287847-1;Israel;ISR;D.2 Domestic public funding on conservation and sustainable use of biodiversity and ecosystems;D.2;#N/A;#N/A;#N/A;#N/A;50;#N/A;30;50;0;0;0;0;#N/A;#N/A;80;0
+ORT-NR7ID-IL-287861-1;Israel;ISR;D.3 Private funding (domestic and international) on conservation and sustainable use of biodiversity and ecosystems;D.3;#N/A;#N/A;#N/A;#N/A;50;#N/A;30;50;0;0;0;0;#N/A;#N/A;80;0
+ORT-NR7ID-IT-285235-1;Italy;ITA;1.1 Percentage of land and sea area covered by biodiversity-inclusive spatial plans;1.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-IT-285251-1;Italy;ITA;2.1 Area under restoration;2.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;0;0;0;0;#N/A;#N/A;#N/A;0
+ORT-NR7ID-IT-285250-1;Italy;ITA;3.1 Coverage of protected areas and other effective area-based conservation measures;3.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-IT-285238-1;Italy;ITA;5.1 Proportion of fish stocks within biologically sustainable levels;5.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-IT-285249-1;Italy;ITA;6.1 Rate of invasive alien species establishment;6.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-IT-285239-1;Italy;ITA;7.1 Index of coastal eutrophication;7.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-IT-285248-1;Italy;ITA;7.2 Pesticide environment concentration and/or aggregated total applied toxicity;7.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-IT-285247-1;Italy;ITA;9.1 Benefits from the sustainable use of wild species;9.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-IT-285240-1;Italy;ITA;9.2 Percentage of the population in traditional occupations;9.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-IT-285237-1;Italy;ITA;10.1 Proportion of agricultural area under productive and sustainable agriculture;10.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;0;0;0;0;#N/A;#N/A;#N/A;0
+ORT-NR7ID-IT-285230-1;Italy;ITA;10.2 Progress towards sustainable forest management;10.2;#N/A;#N/A;#N/A;#N/A;50;#N/A;30;50;25;0;25;0;#N/A;#N/A;80;50
+ORT-NR7ID-IT-285243-1;Italy;ITA;12.1 Average share of the built-up area of cities that is green or blue space for public use for all;12.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-IT-285236-1;Italy;ITA;15.1 Number of companies disclosing their biodiversity-related risks, dependencies and impacts;15.1;#N/A;#N/A;#N/A;#N/A;50;#N/A;30;50;0;0;25;25;#N/A;#N/A;80;50
+ORT-NR7ID-IT-285232-1;Italy;ITA;18.1 Positive incentives in place to promote biodiversity conservation and sustainable use;18.1;#N/A;#N/A;0;0;0;0;30;10;0;0;0;0;#N/A;0;40;0
+ORT-NR7ID-IT-285229-1;Italy;ITA;18.2 Value of subsidies and other incentives harmful to biodiversity;18.2;#N/A;#N/A;0;0;0;0;30;10;0;0;0;0;#N/A;0;40;0
+ORT-NR7ID-IT-285234-1;Italy;ITA;21.1 Indicator on biodiversity information for monitoring the Kunming-Montreal Global Biodiversity Framework;21.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-IT-285233-1;Italy;ITA;22.1 Land-use change and land tenure in the traditional territories of indigenous peoples and local communities;22.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-IT-285246-1;Italy;ITA;A.1 Red List of Ecosystems;A.1;#N/A;#N/A;#N/A;0;50;0;30;10;0;0;0;0;#N/A;50;40;0
+ORT-NR7ID-IT-285245-1;Italy;ITA;A.2 Extent of natural ecosystems;A.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;0;0;0;0;#N/A;#N/A;#N/A;0
+ORT-NR7ID-IT-285242-1;Italy;ITA;A.3 Red List Index;A.3;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-IT-285241-1;Italy;ITA;A.4 Proportion of populations within species with an effective population size greater than 500;A.4;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;0;0;0;0;#N/A;#N/A;#N/A;0
+ORT-NR7ID-IT-285244-1;Italy;ITA;B.1 Services provided by ecosystems;B.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;0;0;0;0;#N/A;#N/A;#N/A;0
+ORT-NR7ID-IT-285253-1;Italy;ITA;C.1 Monetary benefits received in accordance with applicable internationally agreed access and benefit-sharing instruments;C.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-IT-285252-1;Italy;ITA;C.2 Non-monetary benefits arising from applicable international access and benefit-sharing instruments;C.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-IT-285228-1;Italy;ITA;D.1 International public funding, including official development assistance for conservation and sustainable use of biodiversity and ecosystems;D.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-IT-285231-1;Italy;ITA;D.2 Domestic public funding on conservation and sustainable use of biodiversity and ecosystems;D.2;#N/A;#N/A;#N/A;0;50;#N/A;30;50;0;0;25;0;#N/A;#N/A;80;25
+ORT-NR7ID-IT-285227-1;Italy;ITA;D.3 Private funding (domestic and international) on conservation and sustainable use of biodiversity and ecosystems;D.3;#N/A;#N/A;#N/A;0;50;#N/A;30;50;0;0;25;0;#N/A;#N/A;80;25
+ORT-NR7ID-LU-292243-1;Luxembourg;LUX;1.1 Percentage of land and sea area covered by biodiversity-inclusive spatial plans;1.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-LU-292232-1;Luxembourg;LUX;2.1 Area under restoration;2.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;0;0;0;0;#N/A;#N/A;#N/A;0
+ORT-NR7ID-LU-292244-1;Luxembourg;LUX;3.1 Coverage of protected areas and other effective area-based conservation measures;3.1;#N/A;#N/A;0;0;#N/A;#N/A;#N/A;50;0;0;0;0;#N/A;#N/A;#N/A;0
+ORT-NR7ID-LU-292226-1;Luxembourg;LUX;5.1 Proportion of fish stocks within biologically sustainable levels;5.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;0;0;0;0;#N/A;#N/A;#N/A;0
+ORT-NR7ID-LU-292224-1;Luxembourg;LUX;6.1 Rate of invasive alien species establishment;6.1;#N/A;0;#N/A;#N/A;0;0;#N/A;#N/A;0;0;0;0;#N/A;0;#N/A;0
+ORT-NR7ID-LU-292231-1;Luxembourg;LUX;7.1 Index of coastal eutrophication;7.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;0;0;0;0;#N/A;#N/A;#N/A;0
+ORT-NR7ID-LU-292233-1;Luxembourg;LUX;7.2 Pesticide environment concentration and/or aggregated total applied toxicity;7.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;0;0;0;0;#N/A;#N/A;#N/A;0
+ORT-NR7ID-LU-292247-1;Luxembourg;LUX;9.1 Benefits from the sustainable use of wild species;9.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;0;0;0;0;#N/A;#N/A;#N/A;0
+ORT-NR7ID-LU-292234-1;Luxembourg;LUX;9.2 Percentage of the population in traditional occupations;9.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;0;0;0;0;#N/A;#N/A;#N/A;0
+ORT-NR7ID-LU-292248-1;Luxembourg;LUX;10.1 Proportion of agricultural area under productive and sustainable agriculture;10.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;0;0;0;0;#N/A;#N/A;#N/A;0
+ORT-NR7ID-LU-292239-1;Luxembourg;LUX;10.2 Progress towards sustainable forest management;10.2;#N/A;#N/A;0;0;#N/A;#N/A;#N/A;50;0;0;0;0;#N/A;#N/A;#N/A;0
+ORT-NR7ID-LU-292249-1;Luxembourg;LUX;12.1 Average share of the built-up area of cities that is green or blue space for public use for all;12.1;#N/A;#N/A;#N/A;#N/A;0;0;30;50;0;0;10;0;#N/A;0;80;10
+ORT-NR7ID-LU-292250-1;Luxembourg;LUX;15.1 Number of companies disclosing their biodiversity-related risks, dependencies and impacts;15.1;#N/A;#N/A;#N/A;#N/A;0;0;30;50;0;0;10;0;#N/A;0;80;10
+ORT-NR7ID-LU-292228-1;Luxembourg;LUX;18.1 Positive incentives in place to promote biodiversity conservation and sustainable use;18.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;0;0;0;0;#N/A;#N/A;#N/A;0
+ORT-NR7ID-LU-292251-1;Luxembourg;LUX;18.2 Value of subsidies and other incentives harmful to biodiversity;18.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;0;0;0;0;#N/A;#N/A;#N/A;0
+ORT-NR7ID-LU-292227-1;Luxembourg;LUX;21.1 Indicator on biodiversity information for monitoring the Kunming-Montreal Global Biodiversity Framework;21.1;#N/A;#N/A;#N/A;#N/A;0;0;#N/A;#N/A;0;0;0;0;#N/A;0;#N/A;0
+ORT-NR7ID-LU-292235-1;Luxembourg;LUX;22.1 Land-use change and land tenure in the traditional territories of indigenous peoples and local communities;22.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;0;0;0;0;#N/A;#N/A;#N/A;0
+ORT-NR7ID-LU-292237-1;Luxembourg;LUX;A.1 Red List of Ecosystems;A.1;#N/A;#N/A;#N/A;#N/A;0;0;#N/A;#N/A;0;0;0;0;#N/A;0;#N/A;0
+ORT-NR7ID-LU-292236-1;Luxembourg;LUX;A.2 Extent of natural ecosystems;A.2;#N/A;#N/A;0;0;0;0;#N/A;50;0;0;0;0;#N/A;0;#N/A;0
+ORT-NR7ID-LU-292241-1;Luxembourg;LUX;A.3 Red List Index;A.3;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;50;0;0;0;0;#N/A;#N/A;#N/A;0
+ORT-NR7ID-LU-292245-1;Luxembourg;LUX;A.4 Proportion of populations within species with an effective population size greater than 500;A.4;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;0;0;0;0;#N/A;#N/A;#N/A;0
+ORT-NR7ID-LU-292246-1;Luxembourg;LUX;B.1 Services provided by ecosystems;B.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;0;0;0;0;#N/A;#N/A;#N/A;0
+ORT-NR7ID-LU-292229-1;Luxembourg;LUX;C.1 Monetary benefits received in accordance with applicable internationally agreed access and benefit-sharing instruments;C.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;0;0;0;0;#N/A;#N/A;#N/A;0
+ORT-NR7ID-LU-292230-1;Luxembourg;LUX;C.2 Non-monetary benefits arising from applicable international access and benefit-sharing instruments;C.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;0;0;0;0;#N/A;#N/A;#N/A;0
+ORT-NR7ID-LU-292240-1;Luxembourg;LUX;D.1 International public funding, including official development assistance for conservation and sustainable use of biodiversity and ecosystems;D.1;0;0;0;0;#N/A;#N/A;#N/A;#N/A;0;0;0;0;0;#N/A;#N/A;0
+ORT-NR7ID-LU-292242-1;Luxembourg;LUX;D.2 Domestic public funding on conservation and sustainable use of biodiversity and ecosystems;D.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;0;0;0;0;#N/A;#N/A;#N/A;0
+ORT-NR7ID-LU-292225-1;Luxembourg;LUX;D.3 Private funding (domestic and international) on conservation and sustainable use of biodiversity and ecosystems;D.3;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;0;0;0;0;#N/A;#N/A;#N/A;0
+ORT-NR7ID-MT-289645-1;Malta;MLT;1.1 Percentage of land and sea area covered by biodiversity-inclusive spatial plans;1.1;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+ORT-NR7ID-MT-289650-1;Malta;MLT;2.1 Area under restoration;2.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-MT-289644-1;Malta;MLT;3.1 Coverage of protected areas and other effective area-based conservation measures;3.1;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+ORT-NR7ID-MT-289649-1;Malta;MLT;5.1 Proportion of fish stocks within biologically sustainable levels;5.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-MT-289648-1;Malta;MLT;6.1 Rate of invasive alien species establishment;6.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-MT-289647-1;Malta;MLT;7.1 Index of coastal eutrophication;7.1;0;4;0;4;0;0;0;0;0;0;0;0;8;0;0;0
+ORT-NR7ID-MT-289646-1;Malta;MLT;7.2 Pesticide environment concentration and/or aggregated total applied toxicity;7.2;0;4;0;4;0;0;0;0;0;0;0;0;8;0;0;0
+ORT-NR7ID-MT-289652-1;Malta;MLT;9.1 Benefits from the sustainable use of wild species;9.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-MT-289653-1;Malta;MLT;9.2 Percentage of the population in traditional occupations;9.2;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+ORT-NR7ID-MT-289656-1;Malta;MLT;10.1 Proportion of agricultural area under productive and sustainable agriculture;10.1;0;4;0;4;0;0;0;0;0;0;0;0;8;0;0;0
+ORT-NR7ID-MT-289657-1;Malta;MLT;10.2 Progress towards sustainable forest management;10.2;0;4;0;4;0;0;0;0;0;0;0;0;8;0;0;0
+ORT-NR7ID-MT-289658-1;Malta;MLT;12.1 Average share of the built-up area of cities that is green or blue space for public use for all;12.1;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+ORT-NR7ID-MT-289659-1;Malta;MLT;15.1 Number of companies disclosing their biodiversity-related risks, dependencies and impacts;15.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-MT-289660-1;Malta;MLT;18.1 Positive incentives in place to promote biodiversity conservation and sustainable use;18.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-MT-289661-1;Malta;MLT;18.2 Value of subsidies and other incentives harmful to biodiversity;18.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-MT-289662-1;Malta;MLT;21.1 Indicator on biodiversity information for monitoring the Kunming-Montreal Global Biodiversity Framework;21.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-MT-289663-1;Malta;MLT;22.1 Land-use change and land tenure in the traditional territories of indigenous peoples and local communities;22.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-MT-289670-1;Malta;MLT;A.1 Red List of Ecosystems;A.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-MT-289669-1;Malta;MLT;A.2 Extent of natural ecosystems;A.2;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+ORT-NR7ID-MT-289668-1;Malta;MLT;A.3 Red List Index;A.3;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-MT-289667-1;Malta;MLT;A.4 Proportion of populations within species with an effective population size greater than 500;A.4;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-MT-289666-1;Malta;MLT;B.1 Services provided by ecosystems;B.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-MT-289665-1;Malta;MLT;C.1 Monetary benefits received in accordance with applicable internationally agreed access and benefit-sharing instruments;C.1;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+ORT-NR7ID-MT-289664-1;Malta;MLT;C.2 Non-monetary benefits arising from applicable international access and benefit-sharing instruments;C.2;0;4;0;4;0;0;0;0;0;0;0;0;8;0;0;0
+ORT-NR7ID-MT-289655-1;Malta;MLT;D.1 International public funding, including official development assistance for conservation and sustainable use of biodiversity and ecosystems;D.1;0;4;0;4;0;0;0;0;0;0;0;0;8;0;0;0
+ORT-NR7ID-MT-289654-1;Malta;MLT;D.2 Domestic public funding on conservation and sustainable use of biodiversity and ecosystems;D.2;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+ORT-NR7ID-MT-289651-1;Malta;MLT;D.3 Private funding (domestic and international) on conservation and sustainable use of biodiversity and ecosystems;D.3;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-NL-284833-1;Netherlands (Kingdom of the);NLD;1.1 Percentage of land and sea area covered by biodiversity-inclusive spatial plans;1.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-NL-284832-1;Netherlands (Kingdom of the);NLD;2.1 Area under restoration;2.1;4;4;0;0;0;0;0;0;0;0;0;0;8;0;0;0
+ORT-NR7ID-NL-284831-1;Netherlands (Kingdom of the);NLD;3.1 Coverage of protected areas and other effective area-based conservation measures;3.1;0;10;0;4;0;0;0;0;0;0;0;10;14;0;0;10
+ORT-NR7ID-NL-284830-1;Netherlands (Kingdom of the);NLD;5.1 Proportion of fish stocks within biologically sustainable levels;5.1;4;4;0;4;0;0;0;0;0;0;0;0;12;0;0;0
+ORT-NR7ID-NL-284829-1;Netherlands (Kingdom of the);NLD;6.1 Rate of invasive alien species establishment;6.1;0;10;0;0;0;0;0;0;0;0;0;0;10;0;0;0
+ORT-NR7ID-NL-284828-1;Netherlands (Kingdom of the);NLD;7.1 Index of coastal eutrophication;7.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-NL-284827-1;Netherlands (Kingdom of the);NLD;7.2 Pesticide environment concentration and/or aggregated total applied toxicity;7.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-NL-284826-1;Netherlands (Kingdom of the);NLD;9.1 Benefits from the sustainable use of wild species;9.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-NL-284825-1;Netherlands (Kingdom of the);NLD;9.2 Percentage of the population in traditional occupations;9.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-NL-284824-1;Netherlands (Kingdom of the);NLD;10.1 Proportion of agricultural area under productive and sustainable agriculture;10.1;4;4;0;0;0;0;0;0;0;0;0;0;8;0;0;0
+ORT-NR7ID-NL-284823-1;Netherlands (Kingdom of the);NLD;10.2 Progress towards sustainable forest management;10.2;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+ORT-NR7ID-NL-284822-1;Netherlands (Kingdom of the);NLD;12.1 Average share of the built-up area of cities that is green or blue space for public use for all;12.1;20;20;0;0;0;0;30;10;0;0;0;0;40;0;40;0
+ORT-NR7ID-NL-284821-1;Netherlands (Kingdom of the);NLD;15.1 Number of companies disclosing their biodiversity-related risks, dependencies and impacts;15.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-NL-284818-1;Netherlands (Kingdom of the);NLD;18.1 Positive incentives in place to promote biodiversity conservation and sustainable use;18.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-NL-284817-1;Netherlands (Kingdom of the);NLD;18.2 Value of subsidies and other incentives harmful to biodiversity;18.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-NL-284820-1;Netherlands (Kingdom of the);NLD;21.1 Indicator on biodiversity information for monitoring the Kunming-Montreal Global Biodiversity Framework;21.1;4;4;4;25;50;50;30;50;0;0;25;25;37;100;80;50
+ORT-NR7ID-NL-284819-1;Netherlands (Kingdom of the);NLD;22.1 Land-use change and land tenure in the traditional territories of indigenous peoples and local communities;22.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-NL-284843-1;Netherlands (Kingdom of the);NLD;A.1 Red List of Ecosystems;A.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-NL-284842-1;Netherlands (Kingdom of the);NLD;A.2 Extent of natural ecosystems;A.2;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+ORT-NR7ID-NL-284841-1;Netherlands (Kingdom of the);NLD;A.3 Red List Index;A.3;0;10;0;0;0;0;0;0;0;0;0;0;10;0;0;0
+ORT-NR7ID-NL-284840-1;Netherlands (Kingdom of the);NLD;A.4 Proportion of populations within species with an effective population size greater than 500;A.4;4;4;4;4;50;0;30;50;0;0;10;10;16;50;80;20
+ORT-NR7ID-NL-284839-1;Netherlands (Kingdom of the);NLD;B.1 Services provided by ecosystems;B.1;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+ORT-NR7ID-NL-284838-1;Netherlands (Kingdom of the);NLD;C.1 Monetary benefits received in accordance with applicable internationally agreed access and benefit-sharing instruments;C.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-NL-284837-1;Netherlands (Kingdom of the);NLD;C.2 Non-monetary benefits arising from applicable international access and benefit-sharing instruments;C.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-NL-284836-1;Netherlands (Kingdom of the);NLD;D.1 International public funding, including official development assistance for conservation and sustainable use of biodiversity and ecosystems;D.1;4;4;0;0;0;0;0;0;0;0;0;0;8;0;0;0
+ORT-NR7ID-NL-284835-1;Netherlands (Kingdom of the);NLD;D.2 Domestic public funding on conservation and sustainable use of biodiversity and ecosystems;D.2;4;4;0;0;0;0;0;0;0;0;0;0;8;0;0;0
+ORT-NR7ID-NL-284834-1;Netherlands (Kingdom of the);NLD;D.3 Private funding (domestic and international) on conservation and sustainable use of biodiversity and ecosystems;D.3;4;4;0;0;0;0;0;0;0;0;0;0;8;0;0;0
+ORT-NR7ID-NO-286480-1;Norway;NOR;1.1 Percentage of land and sea area covered by biodiversity-inclusive spatial plans;1.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-NO-286498-1;Norway;NOR;2.1 Area under restoration;2.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-NO-286475-1;Norway;NOR;3.1 Coverage of protected areas and other effective area-based conservation measures;3.1;#N/A;#N/A;#N/A;#N/A;50;#N/A;30;10;0;25;25;25;#N/A;#N/A;40;75
+ORT-NR7ID-NO-286490-1;Norway;NOR;5.1 Proportion of fish stocks within biologically sustainable levels;5.1;#N/A;#N/A;#N/A;#N/A;0;0;30;50;0;0;10;10;#N/A;0;80;20
+ORT-NR7ID-NO-286488-1;Norway;NOR;6.1 Rate of invasive alien species establishment;6.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-NO-286479-1;Norway;NOR;7.1 Index of coastal eutrophication;7.1;#N/A;#N/A;#N/A;#N/A;50;#N/A;30;10;0;0;25;25;#N/A;#N/A;40;50
+ORT-NR7ID-NO-286478-1;Norway;NOR;7.2 Pesticide environment concentration and/or aggregated total applied toxicity;7.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-NO-286477-1;Norway;NOR;9.1 Benefits from the sustainable use of wild species;9.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-NO-286476-1;Norway;NOR;9.2 Percentage of the population in traditional occupations;9.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-NO-286473-1;Norway;NOR;10.1 Proportion of agricultural area under productive and sustainable agriculture;10.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-NO-286472-1;Norway;NOR;10.2 Progress towards sustainable forest management;10.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-NO-286489-1;Norway;NOR;12.1 Average share of the built-up area of cities that is green or blue space for public use for all;12.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-NO-286491-1;Norway;NOR;15.1 Number of companies disclosing their biodiversity-related risks, dependencies and impacts;15.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-NO-286484-1;Norway;NOR;18.1 Positive incentives in place to promote biodiversity conservation and sustainable use;18.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-NO-286483-1;Norway;NOR;18.2 Value of subsidies and other incentives harmful to biodiversity;18.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-NO-286493-1;Norway;NOR;21.1 Indicator on biodiversity information for monitoring the Kunming-Montreal Global Biodiversity Framework;21.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-NO-286487-1;Norway;NOR;22.1 Land-use change and land tenure in the traditional territories of indigenous peoples and local communities;22.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-NO-286482-1;Norway;NOR;A.1 Red List of Ecosystems;A.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-NO-286481-1;Norway;NOR;A.2 Extent of natural ecosystems;A.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-NO-286486-1;Norway;NOR;A.3 Red List Index;A.3;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-NO-286485-4;Norway;NOR;A.4 Proportion of populations within species with an effective population size greater than 500;A.4;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-NO-286474-1;Norway;NOR;B.1 Services provided by ecosystems;B.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-NO-286497-1;Norway;NOR;C.1 Monetary benefits received in accordance with applicable internationally agreed access and benefit-sharing instruments;C.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-NO-286496-1;Norway;NOR;C.2 Non-monetary benefits arising from applicable international access and benefit-sharing instruments;C.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-NO-286492-1;Norway;NOR;D.1 International public funding, including official development assistance for conservation and sustainable use of biodiversity and ecosystems;D.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-NO-286495-1;Norway;NOR;D.2 Domestic public funding on conservation and sustainable use of biodiversity and ecosystems;D.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-NO-286494-1;Norway;NOR;D.3 Private funding (domestic and international) on conservation and sustainable use of biodiversity and ecosystems;D.3;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-PL-286853-1;Poland;POL;1.1 Percentage of land and sea area covered by biodiversity-inclusive spatial plans;1.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-PL-286861-1;Poland;POL;2.1 Area under restoration;2.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-PL-286859-1;Poland;POL;3.1 Coverage of protected areas and other effective area-based conservation measures;3.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-PL-286865-1;Poland;POL;5.1 Proportion of fish stocks within biologically sustainable levels;5.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-PL-286867-1;Poland;POL;6.1 Rate of invasive alien species establishment;6.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-PL-286870-1;Poland;POL;7.1 Index of coastal eutrophication;7.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-PL-286869-1;Poland;POL;7.2 Pesticide environment concentration and/or aggregated total applied toxicity;7.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-PL-286877-1;Poland;POL;9.1 Benefits from the sustainable use of wild species;9.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-PL-286875-1;Poland;POL;9.2 Percentage of the population in traditional occupations;9.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-PL-286873-1;Poland;POL;10.1 Proportion of agricultural area under productive and sustainable agriculture;10.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-PL-286871-1;Poland;POL;10.2 Progress towards sustainable forest management;10.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-PL-286880-1;Poland;POL;12.1 Average share of the built-up area of cities that is green or blue space for public use for all;12.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-PL-286882-1;Poland;POL;15.1 Number of companies disclosing their biodiversity-related risks, dependencies and impacts;15.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-PL-286885-1;Poland;POL;18.1 Positive incentives in place to promote biodiversity conservation and sustainable use;18.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-PL-286857-1;Poland;POL;18.2 Value of subsidies and other incentives harmful to biodiversity;18.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-PL-286887-1;Poland;POL;21.1 Indicator on biodiversity information for monitoring the Kunming-Montreal Global Biodiversity Framework;21.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-PL-286889-1;Poland;POL;22.1 Land-use change and land tenure in the traditional territories of indigenous peoples and local communities;22.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-PL-286863-1;Poland;POL;A.1 Red List of Ecosystems;A.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-PL-286855-1;Poland;POL;A.2 Extent of natural ecosystems;A.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-PL-286851-1;Poland;POL;A.3 Red List Index;A.3;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-PL-286840-1;Poland;POL;A.4 Proportion of populations within species with an effective population size greater than 500;A.4;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-PL-286842-1;Poland;POL;B.1 Services provided by ecosystems;B.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-PL-286891-1;Poland;POL;C.1 Monetary benefits received in accordance with applicable internationally agreed access and benefit-sharing instruments;C.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-PL-286893-1;Poland;POL;C.2 Non-monetary benefits arising from applicable international access and benefit-sharing instruments;C.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-PL-286849-1;Poland;POL;D.1 International public funding, including official development assistance for conservation and sustainable use of biodiversity and ecosystems;D.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-PL-286844-1;Poland;POL;D.2 Domestic public funding on conservation and sustainable use of biodiversity and ecosystems;D.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-PL-286846-1;Poland;POL;D.3 Private funding (domestic and international) on conservation and sustainable use of biodiversity and ecosystems;D.3;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-MD-288101-1;Republic of Moldova;MDA;1.1 Percentage of land and sea area covered by biodiversity-inclusive spatial plans;1.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-MD-288095-1;Republic of Moldova;MDA;2.1 Area under restoration;2.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-MD-288100-1;Republic of Moldova;MDA;3.1 Coverage of protected areas and other effective area-based conservation measures;3.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-MD-288089-1;Republic of Moldova;MDA;5.1 Proportion of fish stocks within biologically sustainable levels;5.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-MD-288088-1;Republic of Moldova;MDA;6.1 Rate of invasive alien species establishment;6.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-MD-288087-1;Republic of Moldova;MDA;7.1 Index of coastal eutrophication;7.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-MD-288099-1;Republic of Moldova;MDA;7.2 Pesticide environment concentration and/or aggregated total applied toxicity;7.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-MD-288086-1;Republic of Moldova;MDA;9.1 Benefits from the sustainable use of wild species;9.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-MD-288085-1;Republic of Moldova;MDA;9.2 Percentage of the population in traditional occupations;9.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-MD-288109-1;Republic of Moldova;MDA;10.1 Proportion of agricultural area under productive and sustainable agriculture;10.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-MD-288098-1;Republic of Moldova;MDA;10.2 Progress towards sustainable forest management;10.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-MD-288084-1;Republic of Moldova;MDA;12.1 Average share of the built-up area of cities that is green or blue space for public use for all;12.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-MD-288083-1;Republic of Moldova;MDA;15.1 Number of companies disclosing their biodiversity-related risks, dependencies and impacts;15.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-MD-288082-1;Republic of Moldova;MDA;18.1 Positive incentives in place to promote biodiversity conservation and sustainable use;18.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-MD-288081-1;Republic of Moldova;MDA;18.2 Value of subsidies and other incentives harmful to biodiversity;18.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-MD-288080-1;Republic of Moldova;MDA;21.1 Indicator on biodiversity information for monitoring the Kunming-Montreal Global Biodiversity Framework;21.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-MD-288054-1;Republic of Moldova;MDA;22.1 Land-use change and land tenure in the traditional territories of indigenous peoples and local communities;22.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-MD-288053-1;Republic of Moldova;MDA;A.1 Red List of Ecosystems;A.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-MD-288094-1;Republic of Moldova;MDA;A.2 Extent of natural ecosystems;A.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-MD-288096-1;Republic of Moldova;MDA;A.3 Red List Index;A.3;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-MD-288105-1;Republic of Moldova;MDA;A.4 Proportion of populations within species with an effective population size greater than 500;A.4;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-MD-288091-1;Republic of Moldova;MDA;B.1 Services provided by ecosystems;B.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-MD-288104-1;Republic of Moldova;MDA;C.1 Monetary benefits received in accordance with applicable internationally agreed access and benefit-sharing instruments;C.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-MD-288093-1;Republic of Moldova;MDA;C.2 Non-monetary benefits arising from applicable international access and benefit-sharing instruments;C.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-MD-288103-1;Republic of Moldova;MDA;D.1 International public funding, including official development assistance for conservation and sustainable use of biodiversity and ecosystems;D.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-MD-288102-1;Republic of Moldova;MDA;D.2 Domestic public funding on conservation and sustainable use of biodiversity and ecosystems;D.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-MD-288090-1;Republic of Moldova;MDA;D.3 Private funding (domestic and international) on conservation and sustainable use of biodiversity and ecosystems;D.3;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-SK-291424-1;Slovakia;SVK;1.1 Percentage of land and sea area covered by biodiversity-inclusive spatial plans;1.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-SK-291443-1;Slovakia;SVK;2.1 Area under restoration;2.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-SK-291448-1;Slovakia;SVK;3.1 Coverage of protected areas and other effective area-based conservation measures;3.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-SK-291423-1;Slovakia;SVK;5.1 Proportion of fish stocks within biologically sustainable levels;5.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-SK-291442-1;Slovakia;SVK;6.1 Rate of invasive alien species establishment;6.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-SK-291429-1;Slovakia;SVK;7.1 Index of coastal eutrophication;7.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-SK-291437-1;Slovakia;SVK;7.2 Pesticide environment concentration and/or aggregated total applied toxicity;7.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-SK-291441-1;Slovakia;SVK;9.1 Benefits from the sustainable use of wild species;9.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-SK-291440-1;Slovakia;SVK;9.2 Percentage of the population in traditional occupations;9.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-SK-291428-1;Slovakia;SVK;10.1 Proportion of agricultural area under productive and sustainable agriculture;10.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-SK-291435-1;Slovakia;SVK;10.2 Progress towards sustainable forest management;10.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-SK-291422-1;Slovakia;SVK;12.1 Average share of the built-up area of cities that is green or blue space for public use for all;12.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-SK-291427-1;Slovakia;SVK;15.1 Number of companies disclosing their biodiversity-related risks, dependencies and impacts;15.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-SK-291432-1;Slovakia;SVK;18.1 Positive incentives in place to promote biodiversity conservation and sustainable use;18.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-SK-291434-1;Slovakia;SVK;18.2 Value of subsidies and other incentives harmful to biodiversity;18.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-SK-291426-1;Slovakia;SVK;21.1 Indicator on biodiversity information for monitoring the Kunming-Montreal Global Biodiversity Framework;21.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-SK-291436-1;Slovakia;SVK;22.1 Land-use change and land tenure in the traditional territories of indigenous peoples and local communities;22.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-SK-291444-1;Slovakia;SVK;A.1 Red List of Ecosystems;A.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-SK-291447-1;Slovakia;SVK;A.2 Extent of natural ecosystems;A.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-SK-291446-1;Slovakia;SVK;A.3 Red List Index;A.3;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-SK-291445-1;Slovakia;SVK;A.4 Proportion of populations within species with an effective population size greater than 500;A.4;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-SK-291425-1;Slovakia;SVK;B.1 Services provided by ecosystems;B.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-SK-291431-1;Slovakia;SVK;C.1 Monetary benefits received in accordance with applicable internationally agreed access and benefit-sharing instruments;C.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-SK-291430-1;Slovakia;SVK;C.2 Non-monetary benefits arising from applicable international access and benefit-sharing instruments;C.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-SK-291433-1;Slovakia;SVK;D.1 International public funding, including official development assistance for conservation and sustainable use of biodiversity and ecosystems;D.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-SK-291439-1;Slovakia;SVK;D.2 Domestic public funding on conservation and sustainable use of biodiversity and ecosystems;D.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-SK-291438-1;Slovakia;SVK;D.3 Private funding (domestic and international) on conservation and sustainable use of biodiversity and ecosystems;D.3;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-ES-286795-1;Spain;ESP;1.1 Percentage of land and sea area covered by biodiversity-inclusive spatial plans;1.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-ES-286804-1;Spain;ESP;2.1 Area under restoration;2.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-ES-286780-1;Spain;ESP;3.1 Coverage of protected areas and other effective area-based conservation measures;3.1;#N/A;#N/A;#N/A;#N/A;0;0;30;30;0;0;10;10;#N/A;0;60;20
+ORT-NR7ID-ES-286796-1;Spain;ESP;5.1 Proportion of fish stocks within biologically sustainable levels;5.1;#N/A;#N/A;#N/A;#N/A;50;#N/A;30;30;0;0;25;25;#N/A;#N/A;60;50
+ORT-NR7ID-ES-286785-1;Spain;ESP;6.1 Rate of invasive alien species establishment;6.1;#N/A;#N/A;#N/A;#N/A;0;0;30;30;0;0;10;10;#N/A;0;60;20
+ORT-NR7ID-ES-286790-1;Spain;ESP;7.1 Index of coastal eutrophication;7.1;#N/A;#N/A;#N/A;#N/A;50;#N/A;30;30;0;0;25;25;#N/A;#N/A;60;50
+ORT-NR7ID-ES-286799-1;Spain;ESP;7.2 Pesticide environment concentration and/or aggregated total applied toxicity;7.2;#N/A;#N/A;#N/A;#N/A;0;0;30;30;0;0;10;10;#N/A;0;60;20
+ORT-NR7ID-ES-286802-1;Spain;ESP;9.1 Benefits from the sustainable use of wild species;9.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-ES-286800-1;Spain;ESP;9.2 Percentage of the population in traditional occupations;9.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-ES-286797-1;Spain;ESP;10.1 Proportion of agricultural area under productive and sustainable agriculture;10.1;#N/A;#N/A;#N/A;#N/A;0;0;30;30;0;0;10;10;#N/A;0;60;20
+ORT-NR7ID-ES-286783-1;Spain;ESP;10.2 Progress towards sustainable forest management;10.2;#N/A;#N/A;#N/A;#N/A;0;0;30;30;0;0;10;10;#N/A;0;60;20
+ORT-NR7ID-ES-286787-1;Spain;ESP;12.1 Average share of the built-up area of cities that is green or blue space for public use for all;12.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-ES-286789-1;Spain;ESP;15.1 Number of companies disclosing their biodiversity-related risks, dependencies and impacts;15.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-ES-286778-1;Spain;ESP;18.1 Positive incentives in place to promote biodiversity conservation and sustainable use;18.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-ES-286798-1;Spain;ESP;18.2 Value of subsidies and other incentives harmful to biodiversity;18.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-ES-286781-1;Spain;ESP;21.1 Indicator on biodiversity information for monitoring the Kunming-Montreal Global Biodiversity Framework;21.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-ES-286801-1;Spain;ESP;22.1 Land-use change and land tenure in the traditional territories of indigenous peoples and local communities;22.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-ES-286784-1;Spain;ESP;A.1 Red List of Ecosystems;A.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-ES-286779-1;Spain;ESP;A.2 Extent of natural ecosystems;A.2;#N/A;#N/A;#N/A;#N/A;0;#N/A;30;30;0;25;10;10;#N/A;#N/A;60;45
+ORT-NR7ID-ES-286788-1;Spain;ESP;A.3 Red List Index;A.3;#N/A;#N/A;#N/A;0;50;0;30;50;25;25;25;25;#N/A;50;80;100
+ORT-NR7ID-ES-286794-1;Spain;ESP;A.4 Proportion of populations within species with an effective population size greater than 500;A.4;#N/A;#N/A;#N/A;#N/A;0;0;30;30;0;0;0;0;#N/A;0;60;0
+ORT-NR7ID-ES-286782-1;Spain;ESP;B.1 Services provided by ecosystems;B.1;#N/A;#N/A;#N/A;#N/A;0;0;30;30;0;0;0;0;#N/A;0;60;0
+ORT-NR7ID-ES-286793-1;Spain;ESP;C.1 Monetary benefits received in accordance with applicable internationally agreed access and benefit-sharing instruments;C.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;30;30;0;0;0;0;#N/A;#N/A;60;0
+ORT-NR7ID-ES-286786-1;Spain;ESP;C.2 Non-monetary benefits arising from applicable international access and benefit-sharing instruments;C.2;#N/A;#N/A;#N/A;#N/A;0;#N/A;30;30;0;0;0;0;#N/A;#N/A;60;0
+ORT-NR7ID-ES-286777-1;Spain;ESP;D.1 International public funding, including official development assistance for conservation and sustainable use of biodiversity and ecosystems;D.1;#N/A;#N/A;#N/A;#N/A;0;0;30;30;0;0;0;0;#N/A;0;60;0
+ORT-NR7ID-ES-286792-1;Spain;ESP;D.2 Domestic public funding on conservation and sustainable use of biodiversity and ecosystems;D.2;#N/A;#N/A;#N/A;#N/A;0;0;30;30;0;0;0;0;#N/A;0;60;0
+ORT-NR7ID-ES-286791-1;Spain;ESP;D.3 Private funding (domestic and international) on conservation and sustainable use of biodiversity and ecosystems;D.3;#N/A;#N/A;#N/A;#N/A;0;0;30;30;0;0;0;0;#N/A;0;60;0
+ORT-NR7ID-SE-283684-1;Sweden;SWE;1.1 Percentage of land and sea area covered by biodiversity-inclusive spatial plans;1.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-SE-283675-1;Sweden;SWE;2.1 Area under restoration;2.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;0;0;0;0;#N/A;#N/A;#N/A;0
+ORT-NR7ID-SE-283698-1;Sweden;SWE;3.1 Coverage of protected areas and other effective area-based conservation measures;3.1;#N/A;#N/A;0;0;#N/A;#N/A;#N/A;#N/A;0;0;0;0;#N/A;#N/A;#N/A;0
+ORT-NR7ID-SE-283697-1;Sweden;SWE;5.1 Proportion of fish stocks within biologically sustainable levels;5.1;#N/A;#N/A;0;0;0;0;#N/A;#N/A;0;0;0;0;#N/A;0;#N/A;0
+ORT-NR7ID-SE-283690-1;Sweden;SWE;6.1 Rate of invasive alien species establishment;6.1;#N/A;#N/A;0;0;#N/A;#N/A;#N/A;#N/A;0;0;0;0;#N/A;#N/A;#N/A;0
+ORT-NR7ID-SE-283678-1;Sweden;SWE;7.1 Index of coastal eutrophication;7.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-SE-283689-1;Sweden;SWE;7.2 Pesticide environment concentration and/or aggregated total applied toxicity;7.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;0;0;0;0;#N/A;#N/A;#N/A;0
+ORT-NR7ID-SE-283683-1;Sweden;SWE;9.1 Benefits from the sustainable use of wild species;9.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-SE-283682-1;Sweden;SWE;9.2 Percentage of the population in traditional occupations;9.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-SE-283696-1;Sweden;SWE;10.1 Proportion of agricultural area under productive and sustainable agriculture;10.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-SE-283695-1;Sweden;SWE;10.2 Progress towards sustainable forest management;10.2;#N/A;#N/A;#N/A;#N/A;0;0;#N/A;#N/A;0;0;0;0;#N/A;0;#N/A;0
+ORT-NR7ID-SE-283694-1;Sweden;SWE;12.1 Average share of the built-up area of cities that is green or blue space for public use for all;12.1;#N/A;#N/A;#N/A;#N/A;50;#N/A;30;50;25;0;0;0;#N/A;#N/A;80;25
+ORT-NR7ID-SE-283687-1;Sweden;SWE;15.1 Number of companies disclosing their biodiversity-related risks, dependencies and impacts;15.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-SE-283693-1;Sweden;SWE;18.1 Positive incentives in place to promote biodiversity conservation and sustainable use;18.1;#N/A;#N/A;#N/A;#N/A;0;0;#N/A;#N/A;0;0;0;0;#N/A;0;#N/A;0
+ORT-NR7ID-SE-283692-1;Sweden;SWE;18.2 Value of subsidies and other incentives harmful to biodiversity;18.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-SE-283681-1;Sweden;SWE;21.1 Indicator on biodiversity information for monitoring the Kunming-Montreal Global Biodiversity Framework;21.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-SE-283680-1;Sweden;SWE;22.1 Land-use change and land tenure in the traditional territories of indigenous peoples and local communities;22.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-SE-283686-2;Sweden;SWE;A.1 Red List of Ecosystems;A.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-SE-283677-1;Sweden;SWE;A.2 Extent of natural ecosystems;A.2;#N/A;#N/A;#N/A;#N/A;#N/A;0;#N/A;#N/A;0;0;0;0;#N/A;#N/A;#N/A;0
+ORT-NR7ID-SE-283699-1;Sweden;SWE;A.3 Red List Index;A.3;#N/A;#N/A;0;0;0;0;#N/A;#N/A;0;0;0;0;#N/A;0;#N/A;0
+ORT-NR7ID-SE-284364-1;Sweden;SWE;A.4 Proportion of populations within species with an effective population size greater than 500;A.4;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-SE-283688-1;Sweden;SWE;B.1 Services provided by ecosystems;B.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-SE-283676-1;Sweden;SWE;C.1 Monetary benefits received in accordance with applicable internationally agreed access and benefit-sharing instruments;C.1;#N/A;#N/A;#N/A;#N/A;#N/A;0;#N/A;#N/A;0;0;0;0;#N/A;#N/A;#N/A;0
+ORT-NR7ID-SE-284365-1;Sweden;SWE;C.2 Non-monetary benefits arising from applicable international access and benefit-sharing instruments;C.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-SE-283679-1;Sweden;SWE;D.1 International public funding, including official development assistance for conservation and sustainable use of biodiversity and ecosystems;D.1;#N/A;0;#N/A;0;50;0;30;50;0;0;0;0;#N/A;50;80;0
+ORT-NR7ID-SE-283691-1;Sweden;SWE;D.2 Domestic public funding on conservation and sustainable use of biodiversity and ecosystems;D.2;#N/A;0;#N/A;0;50;0;30;50;0;0;0;0;#N/A;50;80;0
+ORT-NR7ID-SE-283685-1;Sweden;SWE;D.3 Private funding (domestic and international) on conservation and sustainable use of biodiversity and ecosystems;D.3;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-CH-283293-1;Switzerland;CHE;1.1 Percentage of land and sea area covered by biodiversity-inclusive spatial plans;1.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-CH-283245-1;Switzerland;CHE;2.1 Area under restoration;2.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-CH-283291-1;Switzerland;CHE;NA;3.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-CH-283292-1;Switzerland;CHE;5.1 Proportion of fish stocks within biologically sustainable levels;5.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-CH-283288-1;Switzerland;CHE;6.1 Rate of invasive alien species establishment;6.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-CH-283296-1;Switzerland;CHE;7.1 Index of coastal eutrophication;7.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-CH-283252-1;Switzerland;CHE;7.2 Pesticide environment concentration and/or aggregated total applied toxicity;7.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-CH-283295-1;Switzerland;CHE;9.1 Benefits from the sustainable use of wild species;9.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-CH-283299-1;Switzerland;CHE;9.2 Percentage of the population in traditional occupations;9.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-CH-283248-1;Switzerland;CHE;NA;10.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-CH-283284-1;Switzerland;CHE;10.2 Progress towards sustainable forest management;10.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-CH-283298-1;Switzerland;CHE;12.1 Average share of the built-up area of cities that is green or blue space for public use for all;12.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-CH-283283-1;Switzerland;CHE;15.1 Number of companies disclosing their biodiversity-related risks, dependencies and impacts;15.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-CH-283290-1;Switzerland;CHE;18.1 Positive incentives in place to promote biodiversity conservation and sustainable use;18.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-CH-283282-1;Switzerland;CHE;18.2 Value of subsidies and other incentives harmful to biodiversity;18.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-CH-283289-1;Switzerland;CHE;21.1 Indicator on biodiversity information for monitoring the Kunming-Montreal Global Biodiversity Framework;21.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-CH-283294-1;Switzerland;CHE;NA;22.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-CH-283286-1;Switzerland;CHE;NA;A.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-CH-283247-1;Switzerland;CHE;A.2 Extent of natural ecosystems;A.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-CH-283279-1;Switzerland;CHE;A.3 Red List Index;A.3;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-CH-283253-1;Switzerland;CHE;NA;A.4;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-CH-283246-1;Switzerland;CHE;B.1 Services provided by ecosystems;B.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-CH-283297-1;Switzerland;CHE;C.1 Monetary benefits received in accordance with applicable internationally agreed access and benefit-sharing instruments;C.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-CH-283285-1;Switzerland;CHE;C.2 Non-monetary benefits arising from applicable international access and benefit-sharing instruments;C.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-CH-283281-1;Switzerland;CHE;D.1 International public funding, including official development assistance for conservation and sustainable use of biodiversity and ecosystems;D.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-CH-283287-1;Switzerland;CHE;NA;D.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-CH-283280-1;Switzerland;CHE;D.3 Private funding (domestic and international) on conservation and sustainable use of biodiversity and ecosystems;D.3;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-TN-284792-1;Tunisia;TUN;1.1 Percentage of land and sea area covered by biodiversity-inclusive spatial plans;1.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-TN-284800-1;Tunisia;TUN;2.1 Area under restoration;2.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-TN-284810-1;Tunisia;TUN;3.1 Coverage of protected areas and other effective area-based conservation measures;3.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-TN-284809-1;Tunisia;TUN;5.1 Proportion of fish stocks within biologically sustainable levels;5.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-TN-284789-1;Tunisia;TUN;7.1 Index of coastal eutrophication;7.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-TN-284808-1;Tunisia;TUN;7.2 Pesticide environment concentration and/or aggregated total applied toxicity;7.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-TN-284796-1;Tunisia;TUN;9.1 Benefits from the sustainable use of wild species;9.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-TN-284791-1;Tunisia;TUN;9.2 Percentage of the population in traditional occupations;9.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-TN-284811-1;Tunisia;TUN;6.1 Rate of invasive alien species establishment;6.1;0;10;0;0;0;0;30;30;0;0;0;0;10;0;60;0
+ORT-NR7ID-TN-284807-1;Tunisia;TUN;10.1 Proportion of agricultural area under productive and sustainable agriculture;10.1;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+ORT-NR7ID-TN-284806-1;Tunisia;TUN;10.2 Progress towards sustainable forest management;10.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-TN-284790-1;Tunisia;TUN;12.1 Average share of the built-up area of cities that is green or blue space for public use for all;12.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-TN-284795-1;Tunisia;TUN;15.1 Number of companies disclosing their biodiversity-related risks, dependencies and impacts;15.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-TN-284799-1;Tunisia;TUN;18.1 Positive incentives in place to promote biodiversity conservation and sustainable use;18.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-TN-284802-1;Tunisia;TUN;18.2 Value of subsidies and other incentives harmful to biodiversity;18.2;0;10;0;0;0;0;30;30;0;0;0;0;10;0;60;0
+ORT-NR7ID-TN-284793-1;Tunisia;TUN;21.1 Indicator on biodiversity information for monitoring the Kunming-Montreal Global Biodiversity Framework;21.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-TN-284794-1;Tunisia;TUN;22.1 Land-use change and land tenure in the traditional territories of indigenous peoples and local communities;22.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-TN-284801-1;Tunisia;TUN;A.1 Red List of Ecosystems;A.1;10;10;0;0;0;0;30;50;0;0;0;0;20;0;80;0
+ORT-NR7ID-TN-284787-1;Tunisia;TUN;A.2 Extent of natural ecosystems;A.2;10;10;0;0;0;0;30;50;0;0;0;0;20;0;80;0
+ORT-NR7ID-TN-284813-1;Tunisia;TUN;A.3 Red List Index;A.3;10;10;0;0;0;0;30;50;0;0;0;0;20;0;80;0
+ORT-NR7ID-TN-284798-1;Tunisia;TUN;A.4 Proportion of populations within species with an effective population size greater than 500;A.4;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-TN-284812-1;Tunisia;TUN;B.1 Services provided by ecosystems;B.1;0;10;0;0;0;0;30;30;0;0;0;0;10;0;60;0
+ORT-NR7ID-TN-284805-1;Tunisia;TUN;C.1 Monetary benefits received in accordance with applicable internationally agreed access and benefit-sharing instruments;C.1;0;4;0;4;0;50;0;0;0;0;0;0;8;50;0;0
+ORT-NR7ID-TN-284788-1;Tunisia;TUN;C.2 Non-monetary benefits arising from applicable international access and benefit-sharing instruments;C.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-TN-284803-1;Tunisia;TUN;D.1 International public funding, including official development assistance for conservation and sustainable use of biodiversity and ecosystems;D.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-TN-284804-1;Tunisia;TUN;D.2 Domestic public funding on conservation and sustainable use of biodiversity and ecosystems;D.2;10;10;0;0;0;0;30;50;0;0;0;0;20;0;80;0
+ORT-NR7ID-TN-284797-1;Tunisia;TUN;D.3 Private funding (domestic and international) on conservation and sustainable use of biodiversity and ecosystems;D.3;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7-TR-286529-1;Turkiye;TUR;1.1 Percentage of land and sea area covered by biodiversity-inclusive spatial plans;1.1;0;4;0;4;0;0;0;0;0;0;0;0;8;0;0;0
+ORT-NR7-TR-286529-1;Turkiye;TUR;2.1 Area under restoration;2.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7-TR-286529-1;Turkiye;TUR;3.1 Coverage of protected areas and other effective area-based conservation measures;3.1;4;4;4;4;0;0;30;50;0;0;10;10;16;0;80;20
+ORT-NR7-TR-286529-1;Turkiye;TUR;5.1 Proportion of fish stocks within biologically sustainable levels;5.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7-TR-286529-1;Turkiye;TUR;6.1 Rate of invasive alien species establishment;6.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7-TR-286529-1;Turkiye;TUR;7.1 Index of coastal eutrophication;7.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7-TR-286529-1;Turkiye;TUR;7.2 Pesticide environment concentration and/or aggregated total applied toxicity;7.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7-TR-286529-1;Turkiye;TUR;9.1 Benefits from the sustainable use of wild species;9.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7-TR-286529-1;Turkiye;TUR;9.2 Percentage of the population in traditional occupations;9.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7-TR-286529-1;Turkiye;TUR;10.1 Proportion of agricultural area under productive and sustainable agriculture;10.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7-TR-286529-1;Turkiye;TUR;10.2 Progress towards sustainable forest management;10.2;4;4;4;4;0;0;30;50;0;0;10;10;16;0;80;20
+ORT-NR7-TR-286529-1;Turkiye;TUR;12.1 Average share of the built-up area of cities that is green or blue space for public use for all;12.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7-TR-286529-1;Turkiye;TUR;15.1 Number of companies disclosing their biodiversity-related risks, dependencies and impacts;15.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7-TR-286529-1;Turkiye;TUR;18.1 Positive incentives in place to promote biodiversity conservation and sustainable use;18.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7-TR-286529-1;Turkiye;TUR;18.2 Value of subsidies and other incentives harmful to biodiversity;18.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7-TR-286529-1;Turkiye;TUR;21.1 Indicator on biodiversity information for monitoring the Kunming-Montreal Global Biodiversity Framework;21.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7-TR-286529-1;Turkiye;TUR;22.1 Land-use change and land tenure in the traditional territories of indigenous peoples and local communities;22.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7-TR-286529-1;Turkiye;TUR;A.1 Red List of Ecosystems;A.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7-TR-286529-1;Turkiye;TUR;A.2 Extent of natural ecosystems;A.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7-TR-286529-1;Turkiye;TUR;A.3 Red List Index;A.3;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7-TR-286529-1;Turkiye;TUR;A.4 Proportion of populations within species with an effective population size greater than 500;A.4;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7-TR-286529-1;Turkiye;TUR;B.1 Services provided by ecosystems;B.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7-TR-286529-1;Turkiye;TUR;C.1 Monetary benefits received in accordance with applicable internationally agreed access and benefit-sharing instruments;C.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7-TR-286529-1;Turkiye;TUR;C.2 Non-monetary benefits arising from applicable international access and benefit-sharing instruments;C.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7-TR-286529-1;Turkiye;TUR;D.1 International public funding, including official development assistance for conservation and sustainable use of biodiversity and ecosystems;D.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7-TR-286529-1;Turkiye;TUR;D.2 Domestic public funding on conservation and sustainable use of biodiversity and ecosystems;D.2;4;4;4;4;0;0;30;50;0;0;10;10;16;0;80;20
+ORT-NR7-TR-286529-1;Turkiye;TUR;D.3 Private funding (domestic and international) on conservation and sustainable use of biodiversity and ecosystems;D.3;4;4;4;4;0;0;30;50;0;0;10;10;16;0;80;20
+ORT-NR7ID-GB-285431-1;United Kingdom of Great Britain and Northern Ireland;GBR;1.1 Percentage of land and sea area covered by biodiversity-inclusive spatial plans;1.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-GB-285469-1;United Kingdom of Great Britain and Northern Ireland;GBR;2.1 Area under restoration;2.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-GB-285406-1;United Kingdom of Great Britain and Northern Ireland;GBR;3.1 Coverage of protected areas and other effective area-based conservation measures;3.1;20;20;25;25;50;50;30;50;0;25;25;25;90;100;80;75
+ORT-NR7ID-GB-285513-1;United Kingdom of Great Britain and Northern Ireland;GBR;5.1 Proportion of fish stocks within biologically sustainable levels;5.1;20;20;25;25;50;50;30;50;0;25;25;25;90;100;80;75
+ORT-NR7ID-GB-285411-1;United Kingdom of Great Britain and Northern Ireland;GBR;6.1 Rate of invasive alien species establishment;6.1;20;20;25;25;50;50;30;50;0;25;25;25;90;100;80;75
+ORT-NR7ID-GB-285598-1;United Kingdom of Great Britain and Northern Ireland;GBR;7.1 Index of coastal eutrophication;7.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-GB-285595-1;United Kingdom of Great Britain and Northern Ireland;GBR;7.2 Pesticide environment concentration and/or aggregated total applied toxicity;7.2;20;10;25;0;50;0;30;50;0;0;25;0;55;50;80;25
+ORT-NR7ID-GB-285426-1;United Kingdom of Great Britain and Northern Ireland;GBR;9.1 Benefits from the sustainable use of wild species;9.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-GB-285711-1;United Kingdom of Great Britain and Northern Ireland;GBR;9.2 Percentage of the population in traditional occupations;9.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-GB-285591-1;United Kingdom of Great Britain and Northern Ireland;GBR;10.1 Proportion of agricultural area under productive and sustainable agriculture;10.1;10;10;0;0;0;0;0;0;0;0;0;0;20;0;0;0
+ORT-NR7ID-GB-285587-1;United Kingdom of Great Britain and Northern Ireland;GBR;10.2 Progress towards sustainable forest management;10.2;20;20;4;25;50;50;30;50;0;0;25;25;69;100;80;50
+ORT-NR7ID-GB-285583-1;United Kingdom of Great Britain and Northern Ireland;GBR;12.1 Average share of the built-up area of cities that is green or blue space for public use for all;12.1;20;20;25;25;50;50;30;50;0;25;25;25;90;100;80;75
+ORT-NR7ID-GB-285580-1;United Kingdom of Great Britain and Northern Ireland;GBR;15.1 Number of companies disclosing their biodiversity-related risks, dependencies and impacts;15.1;20;20;25;25;50;50;30;50;0;25;25;25;90;100;80;75
+ORT-NR7ID-GB-285577-1;United Kingdom of Great Britain and Northern Ireland;GBR;18.1 Positive incentives in place to promote biodiversity conservation and sustainable use;18.1;20;20;25;25;50;50;30;50;0;25;25;25;90;100;80;75
+ORT-NR7ID-GB-285573-1;United Kingdom of Great Britain and Northern Ireland;GBR;18.2 Value of subsidies and other incentives harmful to biodiversity;18.2;20;20;4;25;50;50;30;50;0;0;25;25;69;100;80;50
+ORT-NR7ID-GB-285569-1;United Kingdom of Great Britain and Northern Ireland;GBR;21.1 Indicator on biodiversity information for monitoring the Kunming-Montreal Global Biodiversity Framework;21.1;20;20;4;25;50;50;30;50;0;0;25;25;69;100;80;50
+ORT-NR7ID-GB-285709-1;United Kingdom of Great Britain and Northern Ireland;GBR;22.1 Land-use change and land tenure in the traditional territories of indigenous peoples and local communities;22.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-GB-285510-2;United Kingdom of Great Britain and Northern Ireland;GBR;A.1 Red List of Ecosystems;A.1;20;20;25;25;50;50;30;50;0;25;25;25;90;100;80;75
+ORT-NR7ID-GB-285505-1;United Kingdom of Great Britain and Northern Ireland;GBR;A.2 Extent of natural ecosystems;A.2;20;20;25;25;50;50;30;50;0;25;25;25;90;100;80;75
+ORT-NR7ID-GB-285500-1;United Kingdom of Great Britain and Northern Ireland;GBR;A.3 Red List Index;A.3;10;10;4;4;50;50;30;50;0;0;10;10;28;100;80;20
+ORT-NR7ID-GB-285495-1;United Kingdom of Great Britain and Northern Ireland;GBR;A.4 Proportion of populations within species with an effective population size greater than 500;A.4;20;10;25;0;50;0;30;50;0;0;25;0;55;50;80;25
+ORT-NR7ID-GB-285490-1;United Kingdom of Great Britain and Northern Ireland;GBR;B.1 Services provided by ecosystems;B.1;20;20;25;25;50;50;30;50;0;25;25;25;90;100;80;75
+ORT-NR7ID-GB-285423-1;United Kingdom of Great Britain and Northern Ireland;GBR;C.1 Monetary benefits received in accordance with applicable internationally agreed access and benefit-sharing instruments;C.1;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-GB-285416-1;United Kingdom of Great Britain and Northern Ireland;GBR;C.2 Non-monetary benefits arising from applicable international access and benefit-sharing instruments;C.2;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A;#N/A
+ORT-NR7ID-GB-285484-1;United Kingdom of Great Britain and Northern Ireland;GBR;D.1 International public funding, including official development assistance for conservation and sustainable use of biodiversity and ecosystems;D.1;20;20;25;25;50;50;30;50;0;25;25;25;90;100;80;75
+ORT-NR7ID-GB-285478-1;United Kingdom of Great Britain and Northern Ireland;GBR;D.2 Domestic public funding on conservation and sustainable use of biodiversity and ecosystems;D.2;20;20;25;25;50;50;30;50;0;25;25;25;90;100;80;75
+ORT-NR7ID-GB-285473-1;United Kingdom of Great Britain and Northern Ireland;GBR;D.3 Private funding (domestic and international) on conservation and sustainable use of biodiversity and ecosystems;D.3;20;20;25;25;50;50;30;50;0;25;25;25;90;100;80;75
